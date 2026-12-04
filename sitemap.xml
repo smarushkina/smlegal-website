@@ -15,7 +15,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-02</lastmod>
+ <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-04</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -140,7 +140,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-02</lastmod>
+ <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-04</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -309,5 +309,15 @@
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/promeni-erpr-zakon-za-chuzhdentsite-2026.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/single-permit-bulgaria-2026-amendments.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/promeni-erpr-zakon-za-chuzhdentsite-2026.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html</loc><lastmod>2026-12-04</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/commercial-representative-office-bulgaria.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/insights/commercial-representative-office-bulgaria.html</loc><lastmod>2026-12-04</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/commercial-representative-office-bulgaria.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
  </url>
 </urlset>
