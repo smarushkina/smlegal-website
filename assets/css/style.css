@@ -969,3 +969,70 @@ html[lang="en"] .hub__faq.is-open::after{content:"Show less ↑"}
 .cta-band p{font-size:.84rem}
 .cta-band .btn{padding-top:12px;padding-bottom:12px}
 @media (max-width:900px){.section--slate .sec-head{display:block}.section--slate .sec-head .eyebrow{margin-bottom:6px}}
+
+/* ===== 05.12.2026 · Начало: лента „Актуално“, банер, последни публикации ===== */
+
+/* 2 · news strip */
+.news-strip{background:var(--rose-l);border-bottom:1px solid var(--line);font-size:.84rem}
+.news-strip__in{display:flex;align-items:center;gap:18px;min-height:44px}
+.news-strip__tag{flex:none;font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-ink);display:inline-flex;align-items:center;gap:8px}
+.news-strip__tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose-d);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(193,140,121,.45)}50%{box-shadow:0 0 0 6px rgba(193,140,121,0)}}
+.news-strip__items{position:relative;flex:1;min-width:0;height:24px;overflow:hidden}
+.news-strip__item{position:absolute;inset:0;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:24px;opacity:0;transform:translateY(100%);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.news-strip__item span{color:var(--muted)}
+.news-strip__item.is-on{opacity:1;transform:none}
+.news-strip__item.is-out{opacity:0;transform:translateY(-100%)}
+.news-strip__item:hover{color:var(--rose-ink)}
+.news-strip__all{flex:none;font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.news-strip__all::after{content:" →"}
+
+/* 1 · hero with banner slider */
+.hero--banners{background:linear-gradient(180deg,var(--paper),var(--bg))}
+.hero__lines{position:absolute;right:-140px;top:50%;width:640px;height:640px;margin-top:-320px;color:var(--rose-d);opacity:.22;pointer-events:none;animation:spin 140s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hb{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:48px;padding-bottom:56px}
+.hb h1{font-size:clamp(1.75rem,2.6vw,2.3rem);margin-bottom:14px}
+.hb .lead{font-size:.98rem;line-height:1.7;margin-bottom:24px;font-style:italic;color:var(--slate-l)}
+.bnr{position:relative;background:transparent}
+.bnr::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--rose-d),var(--rose))}
+.bnr__stage{position:relative;display:grid}
+.bslide{grid-area:1/1;padding:20px 20px 22px 44px;opacity:0;visibility:hidden;transform:translateX(18px);transition:opacity .7s var(--ease),transform .7s var(--ease),visibility 0s .7s}
+.bslide.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.bslide__icon{width:46px;height:46px;fill:none;stroke:var(--rose-d);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px;display:block}
+.bslide__icon .fill{fill:var(--rose-l)}
+.bslide__icon *{stroke-dasharray:160;stroke-dashoffset:160}
+.bslide.is-on .bslide__icon *{animation:draw 1.6s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bslide__tag{display:inline-block;font-size:.64rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-ink);background:var(--rose-l);padding:5px 10px;margin-bottom:14px}
+.bslide__h{font-size:1.45rem;font-weight:300;margin-bottom:10px}
+.bslide p{font-size:.94rem;color:var(--muted);margin-bottom:18px}
+.bnr__nav{display:flex;align-items:center;gap:18px;padding:4px 0 8px 44px;max-width:360px}
+.bnr__dots{display:flex;gap:8px}
+.bnr__dots button{width:9px;height:9px;padding:0;border-radius:50%;border:1px solid var(--rose-d);background:transparent;cursor:pointer;transition:background .3s,width .3s}
+.bnr__dots button[aria-current="true"]{background:var(--rose-d);width:24px;border-radius:5px}
+.bnr__progress{flex:1;height:1px;background:var(--line);position:relative;overflow:hidden}
+.bnr__progress span{position:absolute;inset:0;background:var(--rose-d);transform-origin:left;transform:scaleX(0)}
+.bnr__arrows{display:flex;gap:6px}
+.latest__ctl button{width:36px;height:36px;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);cursor:pointer;color:var(--slate);transition:border-color .25s,background .25s,color .25s}
+.latest__ctl button:hover{border-color:var(--rose-d);background:var(--rose-l);color:var(--ink)}
+.latest__ctl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.sec-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-row h2{margin:0}
+
+/* 9 · latest posts slider */
+.latest{background:var(--sand);padding:80px 0}
+.latest__ctl{display:flex;gap:6px}
+.latest__track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:6px}
+.latest__track::-webkit-scrollbar{display:none}
+.lp{scroll-snap-align:start;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);padding:26px 26px 22px;color:var(--ink);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s;min-height:220px}
+.lp:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(30,31,34,.35);border-color:var(--rose)}
+.lp__meta{font-size:.74rem;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.lp__meta b{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-ink);background:var(--rose-l);padding:4px 8px}
+.lp--news .lp__meta b{background:var(--rose);color:var(--ink)}
+.lp h3{font-size:1.08rem;line-height:1.4;flex:1;margin-bottom:16px;display:block}
+
+@media (max-width:1080px){.hb{grid-template-columns:1fr;gap:32px}.latest__track{grid-auto-columns:calc((100% - 20px)/2)}}
+@media (max-width:640px){.news-strip__all{display:none}.latest__track{grid-auto-columns:85%}.bslide{padding:28px 24px 22px 28px}.bnr__nav{padding-left:28px}.hero__lines{opacity:.12}}
+@media (prefers-reduced-motion:reduce){.hero__lines,.news-strip__tag::before{animation:none}.bslide__icon *{stroke-dashoffset:0!important;animation:none!important}}

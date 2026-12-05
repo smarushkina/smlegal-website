@@ -174,3 +174,59 @@
   fit();window.addEventListener('resize',fit);
   document.querySelectorAll('.hub__tabs [role=tab],.hub__steps button').forEach(function(b){b.addEventListener('click',function(){setTimeout(fit,30)})});
 })();
+
+/* 05.12.2026 · Начало: банер, лента „Актуално“, последни публикации */
+(function(){
+  var d=document,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 1 · banner slider */
+  var s=d.querySelector('[data-banner]');
+  if(s){
+    var slides=s.querySelectorAll('.bslide'),dots=s.querySelectorAll('.bnr__dots button'),bar=s.querySelector('.bnr__progress span');
+    var i=0,DUR=7000,t0=performance.now(),paused=false,left=DUR;
+    function go(n){
+      slides[i].classList.remove('is-on');dots[i].removeAttribute('aria-current');
+      i=(n+slides.length)%slides.length;
+      slides[i].classList.add('is-on');dots[i].setAttribute('aria-current','true');
+      t0=performance.now();left=DUR;
+    }
+    dots.forEach(function(b,k){b.addEventListener('click',function(){go(k)})});
+    function pause(){if(!paused){paused=true;left=Math.max(0,left-(performance.now()-t0));}}
+    function play(){if(paused){paused=false;t0=performance.now();}}
+    s.addEventListener('mouseenter',pause);s.addEventListener('mouseleave',play);
+    s.addEventListener('focusin',pause);s.addEventListener('focusout',play);
+    d.addEventListener('visibilitychange',function(){d.hidden?pause():play()});
+    /* swipe */
+    var x0=null;s.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+    s.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);x0=null});
+    if(!reduce){
+      (function tick(now){
+        if(!paused){var p=1-(left-(now-t0))/DUR;if(p>=1){go(i+1);p=0;}bar.style.transform='scaleX('+Math.min(p,1)+')';}
+        requestAnimationFrame(tick);
+      })(performance.now());
+    }
+  }
+
+  /* 2 · news strip */
+  var items=d.querySelectorAll('.news-strip__item'),j=0;
+  if(items.length>1&&!reduce){
+    var strip=d.querySelector('.news-strip'),hold=false;
+    strip.addEventListener('mouseenter',function(){hold=true});strip.addEventListener('mouseleave',function(){hold=false});
+    setInterval(function(){
+      if(hold||d.hidden)return;
+      var a=items[j];a.classList.remove('is-on');a.classList.add('is-out');
+      setTimeout(function(){a.classList.remove('is-out')},650);
+      j=(j+1)%items.length;items[j].classList.add('is-on');
+    },5500);
+  }
+
+  /* 9 · latest posts arrows */
+  var tr=d.querySelector('.latest__track');
+  if(tr){
+    function step(){var c=tr.querySelector('.lp');return c?c.getBoundingClientRect().width+20:300}
+    d.querySelector('[data-lp]').addEventListener('click',function(){tr.scrollBy({left:-step()})});
+    d.querySelector('[data-ln]').addEventListener('click',function(){
+      if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4)tr.scrollTo({left:0});else tr.scrollBy({left:step()});
+    });
+  }
+})();
