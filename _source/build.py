@@ -546,7 +546,7 @@ def practice_hub(lang, path):
         auds = " ".join(k for k, v in AUDIENCES.items() if key in v["keys"])
         newb = f'<span class="hub__new">{t["new"]}</span>' if key in NEW_KEYS else ""
         tabs.append(f'<button type="button" role="tab" id="tab-{key}" data-key="{key}" data-aud="{auds}" aria-controls="pnl-{key}" aria-selected="{"true" if sel else "false"}" tabindex="{0 if sel else -1}">'
-                    f'<span class="hub__n">{i+1:02d}</span><span class="hub__t">{esc(d["title"])}</span>{newb}</button>')
+                    f'<span class="hub__t">{esc(d["title"])}</span>{newb}</button>')
         svc = "".join(f"<li>{esc(s_)}</li>" for s_ in d["services"])
         q, ans = d["faq"][0]
         rel_posts = [y for y in sorted_posts() if y["practice"] == key]
@@ -557,7 +557,7 @@ def practice_hub(lang, path):
         hidden = "" if sel else " hidden"
         panels.append(
             f'<article class="hub__panel" role="tabpanel" id="pnl-{key}" aria-labelledby="tab-{key}"{hidden}>'
-            f'<header class="hub__head">{icon(p["icon"], "hub__icon")}<div><p class="hub__count">{i+1:02d} <span>{x["of"]} {n:02d}</span></p><h2>{esc(d["title"])}</h2></div></header>'
+            f'<header class="hub__head">{icon(p["icon"], "hub__icon")}<div><h2>{esc(d["title"])}</h2></div></header>'
             f'<p class="hub__lead">{esc(d["lead"])}</p>'
             f'<div class="hub__body hub__body--stack"><div><h3>{x["services"]}</h3><ul class="hub__list hub__list--2">{svc}</ul></div>'
             f'<div class="hub__extra"><div class="hub__faq"><p class="hub__faq-l">{x["faq"]}</p><p class="hub__q">{esc(q)}</p><p>{esc(ans)}</p></div>{relh}</div></div>'
