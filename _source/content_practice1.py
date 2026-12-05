@@ -3,7 +3,7 @@
 
 PRACTICES_1 = [
 {
- "key": "corporate", "icon": "building",
+ "key": "corporate", "lastmod": "2026-11-20", "hub_related": "euro-capital", "related_posts": ["euro-capital"], "icon": "building",
  "bg": {
   "slug": "targovsko-i-korporativno-pravo",
   "title": "Търговско и корпоративно право",
@@ -259,7 +259,7 @@ PRACTICES_1 = [
  }
 },
 {
- "key": "immigration", "icon": "globe",
+ "key": "immigration", "lastmod": "2026-11-20", "hub_related": "blue-card", "related_posts": ["blue-card"], "icon": "globe",
  "bg": {
   "slug": "imigratsionno-pravo",
   "title": "Имиграционно право",

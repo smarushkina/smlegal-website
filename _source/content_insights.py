@@ -3,7 +3,7 @@
 
 INSIGHTS = [
 {
- "id": "euro-capital", "type": "news", "date": "2026-09-08", "practice": "corporate", "read": 4,
+ "id": "euro-capital", "related": ["eor", "hiring-models", "blue-card"], "type": "news", "date": "2026-09-08", "practice": "corporate", "read": 4,
  "bg": {
   "slug": "prodalzhen-srok-preobrazuvane-kapital-evro",
   "title": "Удължен срок за преобразуване на капитала на дружествата в евро",
@@ -46,7 +46,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "nis2", "type": "news", "date": "2026-09-22", "practice": "compliance", "read": 5,
+ "id": "nis2", "related": ["eor", "hiring-models", "blue-card"], "type": "news", "date": "2026-09-22", "practice": "compliance", "read": 5,
  "bg": {
   "slug": "nis2-nov-zakon-za-kibersigurnost",
   "title": "NIS2 в България: новите задължения по Закона за киберсигурност",
@@ -95,7 +95,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "blue-card", "type": "article", "date": "2026-09-29", "practice": "immigration", "read": 6,
+ "id": "blue-card", "related": ["eor", "hiring-models", "nis2"], "type": "article", "date": "2026-09-29", "practice": "immigration", "read": 6,
  "bg": {
   "slug": "sinya-karta-na-es-v-balgariya-rakovodstvo-za-rabotodateli",
   "title": "Синя карта на ЕС в България: ръководство за работодатели",
@@ -112,7 +112,7 @@ INSIGHTS = [
 <h2>Етапи на процедурата</h2>
 <p>Процедурата обикновено включва подготовка на документите от работодателя и служителя, становище на Агенцията по заетостта, решение на дирекция „Миграция“, издаване на виза тип D (когато служителят се намира извън България) и получаване на самата карта след пристигането му. Реалистичната продължителност е няколко месеца, поради което планирането следва да започне своевременно.</p>
 <h2>Предимства пред единното разрешение</h2>
-<p>За разлика от общия режим, при синята карта по правило не се изисква проучване на пазара на труда. Притежателите ѝ се ползват с по-благоприятни условия при смяна на работодателя след първоначален период, при събиране на семейството и при мобилност в рамките на ЕС.</p>
+<p>Притежателите на синя карта се ползват с по-благоприятни условия при смяна на работодателя след първоначален период, при събиране на семейството и при мобилност в рамките на ЕС.</p>
 <h2>Най-чести грешки</h2>
 <ul>
 <li>Възнаграждение, което след актуализацията на прага вече не отговаря на изискването;</li>
@@ -140,7 +140,7 @@ INSIGHTS = [
 <h2>Stages of the procedure</h2>
 <p>The process usually involves preparing documents by the employer and the employee, an opinion from the Employment Agency, a decision by the Migration Directorate, a type D visa (where the employee is outside Bulgaria) and collection of the card after arrival. A realistic timeframe is several months, so planning should start early.</p>
 <h2>Advantages over the single permit</h2>
-<p>Unlike the general regime, a labour market test is, as a rule, not required for a Blue Card. Holders benefit from more favourable conditions for changing employer after an initial period, for family reunification and for mobility within the EU.</p>
+<p>Blue Card holders benefit from more favourable conditions for changing employer after an initial period, for family reunification and for mobility within the EU.</p>
 <h2>Common mistakes</h2>
 <ul>
 <li>A salary that no longer meets the requirement after the threshold is updated;</li>
@@ -154,7 +154,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "vc-instruments", "type": "article", "date": "2026-08-25", "practice": "vc", "read": 6,
+ "id": "vc-instruments", "related": ["eor", "hiring-models", "blue-card"], "type": "article", "date": "2026-08-25", "practice": "vc", "read": 6,
  "bg": {
   "slug": "konvertiruem-zaem-ili-dyalove-finansirane-na-startap",
   "title": "Конвертируем заем или дялове: как да структурираме първото финансиране на стартъп",
@@ -207,7 +207,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "ubo", "type": "article", "date": "2026-07-14", "practice": "compliance", "read": 5,
+ "id": "ubo", "related": ["eor", "hiring-models", "blue-card"], "type": "article", "date": "2026-07-14", "practice": "compliance", "read": 5,
  "bg": {
   "slug": "deystvitelni-sobstvenitsi-zadalzheniya-na-druzhestvata",
   "title": "Действителни собственици: задълженията на дружествата и как да ги изпълним правилно",
@@ -254,7 +254,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "trademarks", "type": "article", "date": "2026-06-30", "practice": "ip", "read": 5,
+ "id": "trademarks", "related": ["eor", "hiring-models", "blue-card"], "type": "article", "date": "2026-06-30", "practice": "ip", "read": 5,
  "bg": {
   "slug": "natsionalna-evropeyska-ili-mezhdunarodna-targovska-marka",
   "title": "Национална, европейска или международна търговска марка — как да изберем",
@@ -295,7 +295,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "eor", "type": "article", "date": "2026-11-16", "practice": "employment", "read": 7, "dark_headings": True,
+ "id": "eor", "related": ["hiring-models", "blue-card", "nis2"], "type": "article", "date": "2026-11-16", "practice": "employment", "read": 7, "dark_headings": True,
  "bg": {
   "slug": "employer-of-record-eor-v-balgariya",
   "title": "Employer of Record (EOR) в България: правна рамка, предимства и особености на модела",
@@ -474,7 +474,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "hiring-models", "type": "article", "date": "2026-11-16", "practice": "employment", "read": 8, "dark_headings": True,
+ "id": "hiring-models", "related": ["eor", "blue-card", "nis2"], "type": "article", "date": "2026-11-16", "practice": "employment", "read": 8, "dark_headings": True,
  "bg": {
   "slug": "naemane-na-sluzhiteli-v-balgariya-bez-mestno-druzhestvo",
   "title": "Наемане на служители в България без местно дружество: EOR, временна работа или собствено дружество?",
@@ -652,4 +652,463 @@ INSIGHTS = [
   ],
  }
 },
+{
+  'id': 'share-transfer', "related": ["ubo", "vc-instruments"], "og_headline": True,
+  'type': 'article',
+  'date': '2026-11-21',
+  'practice': 'corporate',
+  'read': 5,
+  'dark_headings': True,
+  'bg': {
+   'slug': 'prehvarlyane-na-druzhestveni-dyalove-eood-ood', "aside_short": "Учредяване на дружества, сделки с дялове, промени в Търговския регистър и корпоративно обслужване.",
+   'title': 'Прехвърляне на дружествени дялове в ЕООД и ООД: документи, стъпки и разходи',
+   'excerpt': 'Практическо ръководство за продажба, дарение и прехвърляне на дялове между съдружници — какви документи са необходими, как протича процедурата и какво да проверите предварително.',
+   'seo_title': 'Прехвърляне на дружествени дялове в ЕООД и ООД',
+   'seo_desc': 'Как се прехвърлят дружествени дялове в ООД и ЕООД: форма на договора, решение на общото събрание, вписване в Търговския регистър, данъци и чести грешки.',
+   'schema_desc': 'Как се прехвърлят дружествени дялове в ООД и ЕООД: форма на договора, решение на общото събрание, вписване в Търговския регистър, данъци и чести грешки.',
+   'about': 'Търговско право',
+   'body': """
+<p>Прехвърлянето на дружествени дялове е една от най-честите корпоративни промени. Тя се налага при продажба на бизнеса, при влизане на инвеститор, при излизане на съдружник или при семейно преструктуриране. Сделката изглежда проста, но законът предвижда строга форма. Неспазването ѝ води до недействителност на прехвърлянето, а пропуските в документите — до отказ от вписване.</p>
+<p>В тази статия ще намерите стъпките, документите и основните рискове при прехвърляне на дялове в дружество с ограничена отговорност (ООД) и в еднолично дружество с ограничена отговорност (ЕООД).</p>
+<h2>1. Правна рамка</h2>
+<p>Прехвърлянето на дружествени дялове е уредено в чл. 129 от Търговския закон. Дружественият дял може да бъде прехвърлян и наследяван. Договорът за прехвърляне се сключва в писмена форма, с нотариално удостоверяване на подписите и на съдържанието, извършени едновременно. Тази форма е изискване за действителност на сделката — договор без нея е нищожен.</p>
+<p>Същата форма се изисква и за пълномощното, ако някоя от страните се представлява от пълномощник. Това е особено важно при чуждестранни страни: пълномощно, заверено в чужбина, трябва да отговаря на изискванията на българското право, за да бъде прието от нотариуса.</p>
+<h2>2. Прехвърляне между съдружници и на трето лице</h2>
+<h3>Между съдружници в ООД</h3>
+<p>Когато дялът се прехвърля на друг съдружник, не е необходимо приемане на нов член, тъй като приобретателят вече е съдружник. Дружественият договор обаче може да предвижда допълнителни условия — например предварително съгласие или право на първи отказ. Затова преди всяка сделка проверяваме актуалния дружествен договор.</p>
+<h3>На трето лице в ООД</h3>
+<p>Дялът може да бъде прехвърлен на лице извън дружеството само ако то бъде прието за съдружник от общото събрание. Решението се взема с мнозинство повече от три четвърти от капитала, освен ако дружественият договор изисква по-голямо мнозинство. Без такова решение вписването няма да бъде извършено.</p>
+<h3>В ЕООД</h3>
+<p>При ЕООД решенията се вземат от едноличния собственик на капитала. Когато целият капитал се прехвърля на ново лице, дружеството запазва формата си на ЕООД, но се приема нов учредителен акт. Когато се прехвърля част от капитала, ЕООД се преобразува в ООД и се приема дружествен договор.</p>
+<h2>3. Стъпки на процедурата</h2>
+<h3>Стъпка 1: Проверка на дружеството</h3>
+<p>Преди сделката купувачът следва да провери дружеството — вписаните обстоятелства, финансовото му състояние, данъчните и осигурителните задължения, действащите договори и евентуалните съдебни спорове. При по-значими сделки препоръчваме правен одит (due diligence).</p>
+<h3>Стъпка 2: Решение на общото събрание</h3>
+<p>При прехвърляне на трето лице общото събрание приема новия съдружник и, при необходимост, изменя дружествения договор. Когато се променя и управителят, решението може да обхване и това.</p>
+<h3>Стъпка 3: Договор и нотариално удостоверяване</h3>
+<p>Договорът посочва страните, дела, цената и начина на плащане, както и уговорките за отговорност, гаранции и предаване на документацията. Подписите и съдържанието се удостоверяват от нотариус едновременно. Законът изисква и декларации на страните, включително относно изплатените трудови възнаграждения и осигурителни вноски на работниците и служителите на дружеството.</p>
+<h3>Стъпка 4: Вписване в Търговския регистър</h3>
+<p>Промяната се заявява в Търговския регистър към Агенцията по вписванията, заедно с решението на общото събрание, договора, актуализирания дружествен договор или учредителен акт и останалите изискуеми документи. Заявлението може да се подаде електронно, което намалява държавната такса.</p>
+<h3>Стъпка 5: Действителни собственици</h3>
+<p>Ако с прехвърлянето се променят физическите лица, които контролират дружеството, трябва да се обявят и новите данни за <a href="deystvitelni-sobstvenitsi-zadalzheniya-na-druzhestvata.html">действителните собственици</a>. Пропускът е сред най-честите основания за санкции по законодателството срещу изпирането на пари.</p>
+<h2>4. Какви документи са необходими</h2>
+<ul>
+<li>договор за прехвърляне на дружествени дялове с нотариално удостоверяване на подписите и съдържанието;</li>
+<li>решение на общото събрание (при ООД) или решение на едноличния собственик (при ЕООД);</li>
+<li>актуализиран дружествен договор или учредителен акт;</li>
+<li>декларации, изисквани от Търговския закон и от Закона за търговския регистър;</li>
+<li>заявление за вписване и данни за действителните собственици;</li>
+<li>пълномощни в изискуемата форма, когато страните се представляват;</li>
+<li>легализирани или апостилирани и преведени документи — при чуждестранни лица.</li>
+</ul>
+<h2>5. Разходи и данъци</h2>
+<p>Разходите включват нотариалната такса, която зависи от материалния интерес по договора, държавната такса за вписване и възнаграждението за правна помощ. Точен разчет може да бъде направен след като са известни цената и структурата на сделката.</p>
+<p>При продажба от физическо лице положителната разлика между продажната цена и цената на придобиване на дяловете е облагаем доход по Закона за данъците върху доходите на физическите лица. Той се декларира с годишната данъчна декларация. Когато продавачът е дружество, резултатът от сделката се отразява при корпоративното облагане. При дарение и при сделки между свързани лица могат да възникнат допълнителни данъчни последици, затова структурата на сделката трябва да се обсъди предварително.</p>
+<h2>6. Най-чести грешки</h2>
+<ul>
+<li>Договор без едновременно нотариално удостоверяване на подписите и съдържанието — сделката е нищожна;</li>
+<li>Прехвърляне на трето лице без решение на общото събрание за приемането му;</li>
+<li>Пълномощно в неправилна форма, особено когато е заверено в чужбина;</li>
+<li>Неизпълнени изисквания на дружествения договор, като право на първи отказ;</li>
+<li>Непроверени задължения на дружеството, които купувачът открива след сделката;</li>
+<li>Пропуснато обявяване на новите действителни собственици.</li>
+</ul>
+<h2>Как можем да съдействаме?</h2>
+<p>SM Legal изготвя всички документи по сделката, извършва проверка на дружеството, организира нотариалното удостоверяване и подава заявлението в Търговския регистър. Съдействаме и при сделки с чуждестранни купувачи или продавачи, включително когато страните не могат да присъстват в България.</p>
+<p><strong><a href="../kontakti.html">Свържете се с нас</a></strong>, за да обсъдим вашата сделка, на <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Каква форма трябва да има договорът за прехвърляне на дружествени дялове?', 'Писмена форма с нотариално удостоверяване на подписите и на съдържанието, извършени едновременно. Това е форма за действителност — договор без нея е нищожен.'), ('Необходимо ли е решение на общото събрание?', 'Да, когато дялът се прехвърля на лице, което не е съдружник. Общото събрание трябва да го приеме за съдружник с мнозинство повече от три четвърти от капитала, освен ако дружественият договор не предвижда по-голямо мнозинство.'), ('Колко време отнема прехвърлянето на дялове?', 'При готови документи нотариалното удостоверяване се извършва в един ден, а Агенцията по вписванията се произнася по заявлението в рамките на няколко работни дни.'), ('Дължи ли се данък при продажба на дялове?', 'Когато продавачът е физическо лице, положителната разлика между продажната цена и цената на придобиване е облагаем доход и се декларира с годишната данъчна декларация. Когато продавачът е дружество, резултатът се отразява при корпоративното облагане.'), ('Може ли дялове да се прехвърлят чрез пълномощник?', 'Да, но пълномощното трябва да е със същата форма като договора — с нотариално удостоверяване на подписа и съдържанието. Пълномощно, заверено в чужбина, следва да се провери предварително.')],
+   'faq_title': 'Често задавани въпроси',
+  },
+  'en': {
+   'slug': 'transferring-shares-bulgarian-eood-ood', "listing_read": "Read more", "aside_short": "Company formation, share deals, Commercial Register filings and corporate housekeeping.", "author_role": "Attorney-at-law, founder of SM Legal",
+   'title': 'Transferring Shares in a Bulgarian EOOD or OOD: Documents, Steps and Costs',
+   'excerpt': 'A practical guide to selling, gifting or transferring shares between shareholders — the documents required, how the procedure works and what to check in advance.',
+   'seo_title': 'Transferring Shares in a Bulgarian EOOD or OOD',
+   'seo_desc': 'How to transfer shares in a Bulgarian limited liability company: form of the agreement, shareholder approval, registration, tax and common pitfalls.',
+   'schema_desc': 'How to transfer shares in a Bulgarian limited liability company: form of the agreement, shareholder approval, registration, tax and common pitfalls.',
+   'about': 'Corporate law',
+   'body': """
+<p>Share transfers are among the most common corporate changes in Bulgaria. They arise when a business is sold, an investor comes in, a shareholder exits or a family restructures its holdings. The transaction looks simple, but the law prescribes a strict form. Failing to observe it makes the transfer void, and gaps in the paperwork lead to a refusal of registration.</p>
+<p>This article sets out the steps, the documents and the main risks when transferring shares in a limited liability company (OOD) and in a single-member limited liability company (EOOD).</p>
+<h2>1. Legal framework</h2>
+<p>Share transfers are governed by Article 129 of the Bulgarian Commerce Act. A share may be transferred and inherited. The transfer agreement must be in writing, with the signatures and the content notarised simultaneously. This form is a condition of validity: an agreement without it is void.</p>
+<p>The same form applies to a power of attorney if a party is represented. This matters especially for foreign parties: a power of attorney notarised abroad must meet the requirements of Bulgarian law to be accepted by the Bulgarian notary.</p>
+<h2>2. Transfers between shareholders and to third parties</h2>
+<h3>Between shareholders of an OOD</h3>
+<p>When a share is transferred to an existing shareholder, no admission of a new member is needed. The articles of association may, however, impose additional conditions such as prior consent or a right of first refusal, so we always review the current articles before a transaction.</p>
+<h3>To a third party in an OOD</h3>
+<p>A share may be transferred to an outsider only if the general meeting admits that person as a shareholder. The resolution requires a majority of more than three quarters of the capital, unless the articles require a larger majority. Without it, the transfer will not be registered.</p>
+<h3>In an EOOD</h3>
+<p>In an EOOD, decisions are taken by the sole owner of the capital. When the entire capital is transferred, the company remains an EOOD with a new memorandum of association. When only part of the capital is transferred, the EOOD becomes an OOD and articles of association are adopted.</p>
+<h2>3. The steps</h2>
+<h3>Step 1: Checking the company</h3>
+<p>Before the transaction, the buyer should check the company — registered details, financial position, tax and social security liabilities, key contracts and any litigation. For larger deals we recommend a legal due diligence review.</p>
+<h3>Step 2: Shareholder resolution</h3>
+<p>For a transfer to a third party, the general meeting admits the new shareholder and, where needed, amends the articles. If the manager changes, the resolution can cover that too.</p>
+<h3>Step 3: Agreement and notarisation</h3>
+<p>The agreement sets out the parties, the share, the price and payment terms, as well as liability, warranties and the handover of records. The notary certifies the signatures and content at the same time. The law also requires declarations, including on salaries and social security contributions paid to the company's employees.</p>
+<h3>Step 4: Commercial Register filing</h3>
+<p>The change is filed with the Commercial Register at the Registry Agency, together with the resolution, the agreement, the updated articles or memorandum and the other required documents. Filing electronically reduces the state fee.</p>
+<h3>Step 5: Beneficial owners</h3>
+<p>If the transfer changes the individuals who control the company, the new <a href="ultimate-beneficial-owners-company-obligations-bulgaria.html">beneficial ownership</a> details must be declared. Missing this is one of the most common grounds for penalties under anti-money-laundering legislation.</p>
+<h2>4. Documents required</h2>
+<ul>
+<li>share transfer agreement with signatures and content notarised simultaneously;</li>
+<li>general meeting resolution (OOD) or sole owner's decision (EOOD);</li>
+<li>updated articles or memorandum of association;</li>
+<li>declarations required by the Commerce Act and the Commercial Register Act;</li>
+<li>application for registration and beneficial ownership details;</li>
+<li>powers of attorney in the required form, where parties are represented;</li>
+<li>legalised or apostilled and translated documents for foreign parties.</li>
+</ul>
+<h2>5. Costs and tax</h2>
+<p>Costs comprise the notary fee, which depends on the value of the transaction, the state registration fee and our legal fee. We can give an exact estimate once the price and structure of the deal are known.</p>
+<p>When an individual sells shares, the gain between the sale price and the acquisition cost is taxable income under the Personal Income Tax Act and is declared in the annual tax return. When the seller is a company, the result is reflected in its corporate taxation. Gifts and transactions between related parties may have further tax consequences, so the structure should be discussed in advance.</p>
+<h2>6. Common mistakes</h2>
+<ul>
+<li>An agreement without simultaneous notarisation of signatures and content — the transfer is void;</li>
+<li>A transfer to a third party without a general meeting resolution admitting them;</li>
+<li>A power of attorney in the wrong form, especially when notarised abroad;</li>
+<li>Ignoring conditions in the articles, such as a right of first refusal;</li>
+<li>Unchecked company liabilities that the buyer discovers after closing;</li>
+<li>Failing to declare the new beneficial owners.</li>
+</ul>
+<h2>How we can help</h2>
+<p>SM Legal prepares all transaction documents, reviews the company, arranges the notarisation and files with the Commercial Register. We regularly assist foreign buyers and sellers, including when the parties cannot be present in Bulgaria.</p>
+<p><strong><a href="../contact.html">Contact us</a></strong> to discuss your transaction at <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('What form must a share transfer agreement take in Bulgaria?', 'It must be in writing, with the signatures and the content notarised simultaneously. This form is a condition of validity — an agreement without it is void.'), ('Is a shareholder resolution required?', 'Yes, when the share is transferred to someone who is not a shareholder. The general meeting must admit them by a majority of more than three quarters of the capital, unless the articles require a larger majority.'), ('How long does a share transfer take?', 'With documents ready, notarisation takes one day and the Registry Agency decides on the application within a few working days.'), ('Is tax payable on the sale of shares?', 'When the seller is an individual, the gain between the sale price and the acquisition cost is taxable income declared in the annual tax return. When the seller is a company, the result is reflected in its corporate taxation.'), ('Can shares be transferred through an attorney-in-fact?', 'Yes, but the power of attorney must have the same form as the agreement — with signature and content notarised. A power of attorney notarised abroad should be checked in advance.')],
+   'faq_title': 'Frequently asked questions',
+  },
+ },
+{
+  'id': 'work-permits', "related": ["blue-card", "hiring-models"], "og_headline": True,
+  'type': 'article',
+  'date': '2026-11-21',
+  'practice': 'immigration',
+  'read': 4,
+  'modified': '2026-12-02',
+  'dark_headings': True,
+  'bg': {
+   'slug': 'razreshenie-za-rabota-na-chuzhdenets-v-balgariya', "aside_short": "Синя карта на ЕС, единно разрешение, пребиваване на основание търговска дейност и събиране на семейството.",
+   'title': 'Разрешение за работа на чужденец в България: единно разрешение или синя карта?',
+   'excerpt': 'Кой режим да изберете при наемане на служител от трета държава, какви са условията и квотите, как протича процедурата и кои грешки да избегнете.',
+   'seo_title': 'Разрешение за работа на чужденец в България',
+   'seo_desc': 'Как работодател наема гражданин на трета държава: единно разрешение за пребиваване и работа, синя карта на ЕС и други режими — условия, квоти, стъпки.',
+   'schema_desc': 'Как работодател наема гражданин на трета държава: единно разрешение за пребиваване и работа, синя карта на ЕС и други режими — условия, квоти, стъпки.',
+   'about': 'Имиграционно право',
+   'body': """
+<p>Недостигът на кадри кара все повече български работодатели да наемат служители от държави извън Европейския съюз. Гражданите на трети държави обаче могат да работят в България само въз основа на разрешение, издадено по Закона за трудовата миграция и трудовата мобилност и Закона за чужденците в Република България. Изборът на правилния режим определя сроковете, документите и шанса за успех.</p>
+<p>Гражданите на ЕС, на Европейското икономическо пространство и на Швейцария не се нуждаят от разрешение за работа. Тази статия се отнася до всички останали.</p>
+<h2>1. Основните режими накратко</h2>
+<ul>
+<li><strong>Единно разрешение за пребиваване и работа</strong> — общият режим за заетост на граждани на трети държави;</li>
+<li><a href="../pravni-uslugi/sinya-karta-na-es.html"><strong>Синя карта на ЕС</strong></a> — за висококвалифицирани специалисти с висше образование или съответен професионален опит и възнаграждение над законоустановения праг;</li>
+<li><strong>Вътрешнокорпоративен трансфер</strong> — за ръководители, специалисти и стажанти, преместени от дружество от същата група извън ЕС;</li>
+<li><strong>Сезонна заетост</strong> — за работа за ограничен период в сезонни дейности;</li>
+<li><strong>Командироване</strong> — когато чуждестранен работодател изпраща свой служител в България.</li>
+</ul>
+<h2>2. Единно разрешение за пребиваване и работа</h2>
+<p>Единното разрешение е най-широко приложимият режим. То съчетава правото на пребиваване и правото на работа при конкретен работодател в един документ.</p>
+<h3>Основни условия</h3>
+<ul>
+<li><strong>Квота</strong> — общият брой на гражданите на трети държави, наети от работодателя по трудово правоотношение през предходните 12 месеца, не може да надвишава 20% от средносписъчната численост на персонала, а за малките и средните предприятия — 35% (чл. 7, ал. 1, т. 1 от Закона за трудовата миграция и трудовата мобилност);</li>
+<li><strong>Равни условия</strong> — условията на труд и възнаграждението не могат да бъдат по-неблагоприятни от тези за българските служители на сходна позиция;</li>
+<li><strong>Квалификация</strong> — служителят трябва да притежава образованието и опита, които длъжността изисква.</li>
+</ul>
+<h3>Новите правила от декември 2026 г.</h3>
+<p>С измененията в Закона за чужденците в Република България (ДВ, бр. 108 от 1 декември 2026 г.) режимът на единното разрешение стана по-гъвкав, но и по-взискателен:</p>
+<ul>
+<li><strong>Срок за решение</strong> — до 90 дни от подаването на заявлението, с възможно удължаване по изключение с не повече от 30 дни;</li>
+<li><strong>Кандидатстване от България</strong> — чужденец, който вече има разрешено право на пребиваване, може да подаде заявлението, без да напуска страната;</li>
+<li><strong>Смяна на работодател</strong> — възможна след поне 6 месеца при първия работодател, а при установени нарушения на трудовото законодателство от негова страна — и по-рано;</li>
+<li><strong>Безработица</strong> — загубата на работа не води автоматично до отнемане на разрешението при общ период на безработица до 3 месеца, или до 6 месеца при притежаване на ЕРПР повече от две години;</li>
+<li><strong>Задължения на работодателя</strong> — справка-декларация за средносписъчната численост и за броя на наетите граждани на трети държави за последните 12 месеца.</li>
+</ul>
+<p>Подробно разглеждаме промените в публикацията <a href="promeni-erpr-zakon-za-chuzhdentsite-2026.html">„Промени в единното разрешение за пребиваване и работа (ЕРПР) от декември 2026 г.“</a>.</p>
+<h2>3. Синя карта на ЕС</h2>
+<p>Синята карта е предназначена за висококвалифицирана заетост. Тя изисква висше образование или, за определени професии в информационните технологии, доказан професионален опит, както и брутно възнаграждение не по-ниско от законоустановения праг, обвързан със средната работна заплата в страната.</p>
+<p>Притежателите на синя карта се ползват с по-благоприятни условия при смяна на работодателя, за събиране на семейството и за мобилност в рамките на ЕС. Подробно ръководство ще намерите в статията ни <a href="sinya-karta-na-es-v-balgariya-rakovodstvo-za-rabotodateli.html">„Синя карта на ЕС в България: ръководство за работодатели“</a>.</p>
+<h2>4. Кой режим да изберете</h2>
+<h3>Когато позицията е висококвалифицирана</h3>
+<p>Ако кандидатът има висше образование и възнаграждението достига прага, синята карта обикновено е по-изгодният режим заради по-благоприятните условия за служителя и семейството му.</p>
+<h3>Когато става дума за специалисти без висше образование</h3>
+<p>За квалифицирани работници, техници и други специалисти без висше образование подходящият режим обикновено е единното разрешение. Тук е важно работодателят да следи квотата за граждани на трети държави.</p>
+<h3>Когато служителят вече работи в същата група</h3>
+<p>При преместване от дружество от групата извън ЕС вътрешнокорпоративният трансфер може да бъде най-подходящ.</p>
+<h2>5. Как протича процедурата</h2>
+<ol>
+<li><strong>Оценка</strong> — избор на режим, проверка на квотата и на квалификацията на кандидата;</li>
+<li><strong>Подготовка</strong> — трудов договор, длъжностна характеристика, документи на работодателя и служителя, легализация и превод;</li>
+<li><strong>Подаване</strong> — заявление пред дирекция „Миграция“ на МВР, като Агенцията по заетостта дава становище; ако служителят вече има право на пребиваване в България, заявлението за единно разрешение може да се подаде от страната;</li>
+<li><strong>Виза тип D</strong> — когато служителят е в чужбина, след положително решение той получава виза за дългосрочно пребиваване в българското посолство или консулство;</li>
+<li><strong>Документ за пребиваване</strong> — след пристигането служителят получава разрешението и едва тогава може да започне работа.</li>
+</ol>
+<p>За единното разрешение законът изисква решение в рамките на 90 дни от подаването на заявлението, а по изключение — с до 30 дни повече. Заедно с подготовката на документите, издаването на виза и пристигането реалистичната продължителност на цялата процедура е няколко месеца. Затова планирането трябва да започне веднага след избора на кандидат.</p>
+<h2>6. Най-чести грешки</h2>
+<ul>
+<li>Започване на работа преди издаването на разрешението — води до санкции и за работодателя, и за служителя;</li>
+<li>Неправилно изчислена квота за граждани на трети държави;</li>
+<li>Възнаграждение под прага при синя карта или под нивото за сходни позиции при единно разрешение;</li>
+<li>Непълни, непреведени или нелегализирани документи от държавата на произход;</li>
+<li>Пропуснат срок за подновяване на разрешението;</li>
+<li>При прекратяване на трудовия договор — пропуснат 7-дневен срок за регистрация в Агенцията по заетостта или пропуснато уведомяване на дирекция „Миграция“, което може да доведе до отнемане на правото на пребиваване.</li>
+</ul>
+<h2>Как можем да съдействаме?</h2>
+<p>SM Legal съчетава имиграционна и трудовоправна експертиза. Оценяваме кой режим е подходящ, изготвяме трудовия договор и документите, подаваме заявлението и поддържаме комуникацията с институциите до получаването на разрешението и при последващото му подновяване.</p>
+<p><strong><a href="../kontakti.html">Свържете се с нас</a></strong>, за да обсъдим наемането на вашия служител, на <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Кой издава разрешение за работа на чужденец в България?', 'Заявлението за единно разрешение за пребиваване и работа или за синя карта на ЕС се подава пред дирекция „Миграция“ на МВР, а Агенцията по заетостта дава становище относно работодателя и условията на заетостта.'), ('Колко чужденци може да наеме един работодател?', 'Общият брой на гражданите на трети държави, наети от работодателя през предходните 12 месеца, не може да надвишава 20% от средносписъчната численост на персонала, а за малките и средните предприятия — 35%.'), ('Каква е разликата между единно разрешение и синя карта?', 'Синята карта е за висококвалифицирани специалисти с висше образование или съответен опит и възнаграждение над законовия праг и дава по-благоприятни условия при смяна на работодателя и събиране на семейството. Единното разрешение е общият режим за заетост на граждани на трети държави.'), ('Колко време отнема получаването на разрешение за работа?', 'За единното разрешение законът изисква решение в рамките на 90 дни от подаването на заявлението, с възможно удължаване по изключение с до 30 дни. Заедно с подготовката на документите и издаването на виза тип D реалистичната продължителност на цялата процедура е няколко месеца.'), ('Нужно ли е разрешение за работа за граждани на ЕС?', 'Не. Гражданите на ЕС, на Европейското икономическо пространство и на Швейцария имат свободен достъп до пазара на труда, но при пребиваване над три месеца получават удостоверение за продължително пребиваване.'), ('Може ли служител с единно разрешение да смени работодателя си?', 'Да. След промените от декември 2026 г. смяната е възможна, след като служителят е работил поне 6 месеца при първия работодател, а при установени нарушения на трудовото законодателство от страна на работодателя — и по-рано. Новият работодател или служителят подава заявление за смяна в дирекция „Миграция“.')],
+   'faq_title': 'Често задавани въпроси',
+  },
+  'en': {
+   'slug': 'work-permits-bulgaria-single-permit-or-blue-card', "listing_read": "Read more", "aside_short": "EU Blue Card, single permit, residence based on business activity and family reunification.", "author_role": "Attorney-at-law, founder of SM Legal",
+   'title': 'Work Permits in Bulgaria: Single Permit or EU Blue Card?',
+   'excerpt': 'Which route to choose when hiring a non-EU national in Bulgaria, what the conditions and quotas are, how the procedure works and which mistakes to avoid.',
+   'seo_title': 'Bulgaria Work Permit: Single Permit or Blue Card?',
+   'seo_desc': 'How Bulgarian employers hire non-EU nationals: the single permit, the EU Blue Card and other routes — conditions, quotas, steps and common mistakes.',
+   'schema_desc': 'How Bulgarian employers hire non-EU nationals: the single permit, the EU Blue Card and other routes — conditions, quotas, steps and common mistakes.',
+   'about': 'Immigration',
+   'body': """
+<p>Labour shortages are leading more and more Bulgarian employers to hire people from outside the European Union. Non-EU nationals may, however, work in Bulgaria only on the basis of a permit issued under the Labour Migration and Labour Mobility Act and the Foreigners in the Republic of Bulgaria Act. Choosing the right route determines the timeline, the documents and the chances of success.</p>
+<p>Citizens of the EU, the European Economic Area and Switzerland do not need a work permit. This article concerns everyone else.</p>
+<h2>1. The main routes at a glance</h2>
+<ul>
+<li><strong>Single permit for residence and work</strong> — the general route for employing non-EU nationals;</li>
+<li><a href="../practice-areas/eu-blue-card-bulgaria.html"><strong>EU Blue Card</strong></a> — for highly qualified professionals with a degree or relevant professional experience and a salary above the statutory threshold;</li>
+<li><strong>Intra-corporate transfer</strong> — for managers, specialists and trainees moved from a group company outside the EU;</li>
+<li><strong>Seasonal work</strong> — for limited periods in seasonal activities;</li>
+<li><strong>Posting</strong> — when a foreign employer sends its own employee to Bulgaria.</li>
+</ul>
+<h2>2. The single permit</h2>
+<p>The single permit is the most widely used route. It combines the right to reside and the right to work for a specific employer in one document.</p>
+<h3>Key conditions</h3>
+<ul>
+<li><strong>Quota</strong> — the total number of non-EU nationals employed by the employer over the previous 12 months may not exceed 20% of its average headcount, or 35% for small and medium-sized enterprises (Article 7(1)(1) of the Labour Migration and Labour Mobility Act);</li>
+<li><strong>Equal treatment</strong> — working conditions and pay may not be less favourable than for Bulgarian employees in a comparable position;</li>
+<li><strong>Qualification</strong> — the employee must have the education and experience the position requires.</li>
+</ul>
+<h3>New rules from December 2026</h3>
+<p>Following the amendments to the Foreigners in the Republic of Bulgaria Act (State Gazette No. 108 of 1 December 2026), the single permit regime has become more flexible, but also more demanding:</p>
+<ul>
+<li><strong>Decision period</strong> — up to 90 days from the application, extendable exceptionally by no more than 30 days;</li>
+<li><strong>Applying from within Bulgaria</strong> — a foreign national who already holds a right of residence may apply without leaving the country;</li>
+<li><strong>Changing employer</strong> — possible after at least 6 months with the first employer, or earlier where labour law breaches by that employer have been established;</li>
+<li><strong>Unemployment</strong> — losing a job does not automatically lead to withdrawal of the permit if total unemployment does not exceed 3 months, or 6 months where the permit has been held for more than two years;</li>
+<li><strong>Employer obligations</strong> — a declaration of the average headcount and of the third-country nationals employed over the previous 12 months.</li>
+</ul>
+<p>We discuss the changes in detail in <a href="single-permit-bulgaria-2026-amendments.html">“Bulgaria's Single Permit for Residence and Work: What Changes from December 2026”</a>.</p>
+<h2>3. The EU Blue Card</h2>
+<p>The Blue Card is designed for highly qualified employment. It requires a higher education degree or, for certain IT occupations, proven professional experience, and a gross salary at least equal to the statutory threshold linked to the national average salary.</p>
+<p>Holders enjoy more favourable conditions for changing employer, family reunification and mobility within the EU. See our detailed <a href="eu-blue-card-bulgaria-employer-guide.html">“EU Blue Card in Bulgaria: A Guide for Employers”</a>.</p>
+<h2>4. Which route to choose</h2>
+<h3>For highly qualified positions</h3>
+<p>If the candidate has a degree and the salary meets the threshold, the Blue Card is usually the better route, given its more favourable terms for the employee and their family.</p>
+<h3>For skilled workers without a degree</h3>
+<p>For skilled workers, technicians and other specialists without higher education, the single permit is usually the right route. The employer needs to keep track of the quota for non-EU nationals.</p>
+<h3>For employees already in the same group</h3>
+<p>Where the employee moves from a group company outside the EU, an intra-corporate transfer may be the best fit.</p>
+<h2>5. How the procedure works</h2>
+<ol>
+<li><strong>Assessment</strong> — choosing the route, checking the quota and the candidate's qualifications;</li>
+<li><strong>Preparation</strong> — employment contract, job description, employer and employee documents, legalisation and translation;</li>
+<li><strong>Filing</strong> — application to the Migration Directorate of the Ministry of Interior, with an opinion from the Employment Agency; if the employee already holds a right of residence in Bulgaria, the single permit application may be filed from within the country;</li>
+<li><strong>Type D visa</strong> — where the employee is abroad, after a positive decision they obtain a long-stay visa from the Bulgarian embassy or consulate;</li>
+<li><strong>Residence document</strong> — after arrival the employee receives the permit, and only then may start work.</li>
+</ol>
+<p>For the single permit, the law requires a decision within 90 days of the application, or exceptionally up to 30 days longer. Including document preparation, the visa and arrival, the whole procedure realistically takes several months, so planning should start as soon as the candidate is selected.</p>
+<h2>6. Common mistakes</h2>
+<ul>
+<li>Starting work before the permit is issued — leading to penalties for both employer and employee;</li>
+<li>Miscalculating the quota of non-EU nationals;</li>
+<li>A salary below the Blue Card threshold, or below the level for comparable positions under the single permit;</li>
+<li>Incomplete, untranslated or non-legalised documents from the country of origin;</li>
+<li>Missing the renewal deadline;</li>
+<li>On termination of employment — missing the 7-working-day deadline to register with the Employment Agency or failing to notify the Migration Directorate, which may lead to withdrawal of the right of residence.</li>
+</ul>
+<h2>How we can help</h2>
+<p>SM Legal combines immigration and employment law expertise. We assess the right route, draft the employment contract and documents, file the application and handle communication with the authorities until the permit is issued and when it is renewed.</p>
+<p><strong><a href="../contact.html">Contact us</a></strong> to discuss your hire at <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Who issues work permits for foreign nationals in Bulgaria?', 'Applications for a single permit or an EU Blue Card are filed with the Migration Directorate of the Ministry of Interior, and the Employment Agency gives an opinion on the employer and the terms of employment.'), ('How many non-EU employees can an employer hire?', 'Non-EU nationals employed over the previous 12 months may not exceed 20% of the employer’s average headcount, or 35% for small and medium-sized enterprises.'), ('What is the difference between the single permit and the Blue Card?', 'The Blue Card is for highly qualified professionals with a degree or relevant experience paid above the statutory threshold, and offers more favourable terms for changing employer and family reunification. The single permit is the general route for employing non-EU nationals.'), ('How long does it take to get a work permit in Bulgaria?', 'For the single permit, the law requires a decision within 90 days of the application, extendable exceptionally by up to 30 days. Including document preparation and the issuing of a type D visa, the whole procedure realistically takes several months.'), ('Do EU citizens need a work permit in Bulgaria?', 'No. Citizens of the EU, the EEA and Switzerland have free access to the labour market, but must obtain a long-term residence certificate if they stay longer than three months.'), ('Can a single permit holder change employer?', 'Yes. Following the December 2026 amendments, a change is possible after the employee has worked for the first employer for at least 6 months, or earlier where labour law breaches by that employer have been established. The new employer or the employee files an application with the Migration Directorate.')],
+   'faq_title': 'Frequently asked questions',
+  },
+ },
+{
+  'id': 'single-permit-2026', "related": ["blue-card", "work-permits"], "published_meta": True, "og_headline": True,
+  'type': 'news',
+  'date': '2026-12-02',
+  'practice': 'immigration',
+  'read': 3,
+  'dark_headings': True,
+  'bg': {
+   'slug': 'promeni-erpr-zakon-za-chuzhdentsite-2026', "card_excerpt": "Новите правила по Закона за чужденците: срок за решение 90 дни, смяна на работодател след 6 месеца и допустим период на безработица.", "aside_short": "Синя карта на ЕС, единно разрешение, пребиваване на основание търговска дейност и събиране на семейството.", "keywords": "ЕРПР, единно разрешение за пребиваване и работа, промени в Закона за чужденците 2026, смяна на работодател, безработица, Директива (ЕС) 2024/1233", "og_image_alt": "Единното разрешение за пребиваване и работа: промените от декември 2026 г.",
+   'title': 'Промени в единното разрешение за пребиваване и работа (ЕРПР) от декември 2026 г.',
+   'excerpt': 'Какво променя Законът за изменение и допълнение на Закона за чужденците за работодателите и за гражданите на трети държави — срокове, смяна на работодател и загуба на работа.',
+   'seo_title': 'Промени в ЕРПР 2026: новите правила',
+   'seo_desc': 'Новите правила за ЕРПР по ЗЧРБ (ДВ, бр. 108/2026): срок за решение 90 дни, смяна на работодател след 6 месеца, допустима безработица до 3 или 6 месеца.',
+   'schema_desc': 'Новите правила за ЕРПР по ЗЧРБ (ДВ, бр. 108/2026): срок за решение 90 дни, смяна на работодател след 6 месеца, допустима безработица до 3 или 6 месеца.',
+   'about': 'Имиграционно право',
+   'og_image': 'og/erpr-2026-bg.png',
+   'body': """
+<p>В „Държавен вестник“, бр. 108 от 1 декември 2026 г. е обнародван Законът за изменение и допълнение на Закона за чужденците в Република България. С него в българското право се въвежда Директива (ЕС) 2024/1233 относно единната процедура за кандидатстване и единното разрешение за пребиваване и работа. Промените засягат сроковете за издаване на ЕРПР, възможността работникът да смени работодател и последиците от загубата на работа.</p>
+<p>Законът не съдържа специална разпоредба за влизане в сила. Затова се прилага общото правило на чл. 5, ал. 5 от Конституцията — той влиза в сила три дни след обнародването си.</p>
+<h2>Ясни срокове за цялата процедура</h2>
+<p>Досега производството траеше до два месеца и при фактическа и правна сложност можеше да се удължи с още два. Сега решението трябва да бъде взето в рамките на 90 дни от подаването на заявлението. Удължаване е допустимо само по изключение и с не повече от 30 дни. Законът определя и сроковете между институциите:</p>
+<ul>
+<li>дирекция „Миграция“ изпраща преписката на Агенцията по заетостта в 14-дневен срок;</li>
+<li>Агенцията по заетостта дава становище в срок до 15 дни;</li>
+<li>при нередовност в документите заявителят получава 7 дни да я отстрани, а през това време срокът спира да тече.</li>
+</ul>
+<p>Има и важна новост: ако Агенцията по заетостта не посочи нередовности в своя срок, документите се смятат за редовни.</p>
+<h2>Кандидатстване от България</h2>
+<p>Чужденец, който вече има разрешено право на пребиваване, може да подаде първото заявление и следващите заявления, без да напуска страната. Изискването да бъде в чужбина остава само за кандидатите без право на пребиваване в България.</p>
+<h2>Смяна на работодател и на длъжност</h2>
+<p>Член 16 от Закона за трудовата миграция и трудовата мобилност се отменя, а правилата за смяна на работодател вече са в чл. 24и от Закона за чужденците. Работникът може да смени работодателя си, след като е работил поне 6 месеца при първия. Може да го направи и по-рано, ако Главна инспекция по труда има данни за нарушения на трудовото законодателство от страна на първия работодател. Смяна на длъжността при същия работодател също е възможна след 6 месеца на заеманата позиция.</p>
+<h2>Загубата на работа вече не води автоматично до отнемане на разрешението</h2>
+<p>Досега прекратяването на трудовото правоотношение беше основание ЕРПР да бъде отнето. Новият режим допуска определен период на безработица:</p>
+<ul>
+<li>до 3 месеца общо за срока на валидност на документа;</li>
+<li>до 6 месеца, ако чужденецът притежава ЕРПР повече от две години;</li>
+<li>с още 3 месеца, ако компетентен орган е установил особено експлоататорски условия на труд.</li>
+</ul>
+<p>Тази възможност е обвързана със строги задължения. В срок до 7 работни дни след прекратяването на договора чужденецът трябва да се регистрира в Агенцията по заетостта. След това в срок до 3 дни трябва да уведоми дирекция „Миграция“ за регистрацията. Ако не го направи, правото му на пребиваване може да бъде отнето.</p>
+<h2>По-строги изисквания към работодателите</h2>
+<p>Работодателят вече подава справка-декларация за средносписъчната численост на персонала и за броя на наетите граждани на трети държави за последните 12 месеца. Когато има основателни съмнения за декларирания от чужденеца адрес, се прави проверка на място. Ако достъпът до пазара на труда бъде отнет по вина на работодателя, той дължи обезщетение на работника. Освен това обжалването на отказ за издаване на ЕРПР не спира изпълнението му.</p>
+<h2>Как можем да съдействаме?</h2>
+<p>Адвокатско дружество Марушкина консултира работодатели и граждани на трети държави по всички въпроси, свързани с <a href="razreshenie-za-rabota-na-chuzhdenets-v-balgariya.html">единното разрешение за пребиваване и работа</a>, <a href="../pravni-uslugi/sinya-karta-na-es.html">синята карта на ЕС</a> и трудовата миграция — от подготовката на документите до смяната на работодател и подновяването на разрешението.</p>
+<p><a href="../kontakti.html">Свържете се с нас</a> на <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('От кога се прилагат новите правила за ЕРПР?', 'Законът е обнародван в „Държавен вестник“, бр. 108 от 1 декември 2026 г. Той няма специална разпоредба за влизане в сила и затова влиза в сила три дни след обнародването си.'), ('Мога ли да остана в България, ако загубя работата си?', 'Да, в рамките на допустимия период на безработица — до 3 месеца, или до 6 месеца при притежаване на ЕРПР повече от две години, ако се регистрирате в Агенцията по заетостта в срок до 7 работни дни и уведомите дирекция „Миграция“ в срок до 3 дни след регистрацията.'), ('Кога мога да сменя работодателя си?', 'След като сте работили поне 6 месеца при първия работодател. По-ранна смяна е възможна, ако Главна инспекция по труда разполага с данни за нарушения на трудовото законодателство от страна на първия работодател.'), ('Какво става, ако документът ми изтече по време на процедурата?', 'Можете да останете в страната, докато бъде взето решение по заявлението.')],
+   'faq_title': 'Въпроси и отговори',
+  },
+  'en': {
+   'slug': 'single-permit-bulgaria-2026-amendments', "listing_read": "Read more", "card_excerpt": "The new rules under the Foreigners Act: a 90-day decision period, changing employer after 6 months and a permitted period of unemployment.", "aside_short": "EU Blue Card, single permit, residence based on business activity and family reunification.", "author_role": "Attorney-at-law, founder of SM Legal", "keywords": "single permit Bulgaria, Bulgarian work permit 2026, Foreigners Act amendments, change of employer, unemployment, Directive (EU) 2024/1233", "og_image_alt": "Bulgaria's Single Permit: What Changes from December 2026",
+   'title': "Bulgaria's Single Permit for Residence and Work: What Changes from December 2026",
+   'excerpt': 'What the amendments to the Foreigners in the Republic of Bulgaria Act mean for employers and third-country nationals — deadlines, changing employer and loss of employment.',
+   'seo_title': 'Single Permit Bulgaria: 2026 Amendments',
+   'seo_desc': "Amendments to Bulgaria's Foreigners Act (SG 108/2026): 90-day decision period, employer change after 6 months, up to 3 or 6 months of permitted unemployment.",
+   'schema_desc': "Amendments to Bulgaria's Foreigners Act (SG 108/2026): 90-day decision period, employer change after 6 months, up to 3 or 6 months of permitted unemployment.",
+   'about': 'Immigration law',
+   'og_image': 'og/single-permit-2026-en.png',
+   'body': """
+<p>The Act amending the Foreigners in the Republic of Bulgaria Act was published in State Gazette No. 108 of 1 December 2026. It transposes Directive (EU) 2024/1233 on the single application procedure and the single permit for residence and work. The amendments affect the deadlines for issuing the single permit, the worker's ability to change employer and the consequences of losing a job.</p>
+<p>The Act contains no specific entry-into-force provision. The general rule under Article 5(5) of the Constitution therefore applies, and the Act enters into force three days after its publication.</p>
+<h2>Clear deadlines for the whole procedure</h2>
+<p>Until now the procedure could take up to two months, extendable by a further two months in factually and legally complex cases. A decision must now be taken within 90 days of the application. An extension is allowed only exceptionally and by no more than 30 days. The Act also sets deadlines between the authorities:</p>
+<ul>
+<li>the Migration Directorate forwards the file to the Employment Agency within 14 days;</li>
+<li>the Employment Agency issues its opinion within 15 days;</li>
+<li>where documents are incomplete, the applicant has 7 days to remedy the defect, and the time limit is suspended in the meantime.</li>
+</ul>
+<p>An important novelty: if the Employment Agency does not report any defects within its deadline, the documents are deemed to be in order.</p>
+<h2>Applying from within Bulgaria</h2>
+<p>A foreign national who already holds a right of residence may file both the first and any subsequent application without leaving the country. The requirement to be abroad now applies only to applicants who have no right of residence in Bulgaria.</p>
+<h2>Changing employer or position</h2>
+<p>Article 16 of the Labour Migration and Labour Mobility Act is repealed, and the rules on changing employer now sit in Article 24i of the Foreigners Act. The worker may change employer after working for the first employer for at least 6 months. An earlier change is possible where the General Labour Inspectorate holds data on breaches of labour law by the first employer. A change of position with the same employer is likewise possible after 6 months in the current role.</p>
+<h2>Losing a job no longer automatically means losing the permit</h2>
+<p>Until now, termination of employment was a ground for withdrawing the single permit. The new regime allows a limited period of unemployment:</p>
+<ul>
+<li>up to 3 months in total during the validity of the residence document;</li>
+<li>up to 6 months where the foreign national has held the single permit for more than two years;</li>
+<li>a further 3 months where a competent authority has found particularly exploitative working conditions.</li>
+</ul>
+<p>This flexibility comes with strict obligations. Within 7 working days of the termination of employment, the foreign national must register with the Employment Agency and then, within 3 days, notify the Migration Directorate of the registration. Failure to do so may lead to withdrawal of the right of residence.</p>
+<h2>Stricter requirements for employers</h2>
+<p>Employers must now submit a declaration of the average number of staff and of the third-country nationals employed over the previous 12 months. Where there are reasonable doubts about the address declared by the foreign national, an on-site check is carried out. If access to the labour market is withdrawn through the employer's fault, the employer owes the worker compensation. In addition, an appeal against a refusal to issue a single permit does not suspend its enforcement.</p>
+<h2>How can we help?</h2>
+<p>SM Legal — Marushkina Law Firm advises employers and third-country nationals on all matters relating to the <a href="work-permits-bulgaria-single-permit-or-blue-card.html">single permit for residence and work</a>, the <a href="eu-blue-card-bulgaria-employer-guide.html">EU Blue Card</a> and labour migration — from preparing the documents to changing employer and renewing the permit.</p>
+<p><a href="../contact.html">Contact us</a> at <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('When do the new single permit rules apply?', 'The Act was published in State Gazette No. 108 of 1 December 2026. It has no specific entry-into-force provision and therefore enters into force three days after its publication.'), ('Can I stay in Bulgaria if I lose my job?', 'Yes, within the permitted period of unemployment — up to 3 months, or up to 6 months if you have held the single permit for more than two years — provided you register with the Employment Agency within 7 working days and notify the Migration Directorate within 3 days of registering.'), ('When can I change employer?', 'After working for your first employer for at least 6 months. An earlier change is possible where the General Labour Inspectorate holds data on breaches of labour law by the first employer.'), ('What happens if my document expires during the procedure?', 'You may remain in Bulgaria until a decision is taken on your application.')],
+   'faq_title': 'Questions and answers',
+  },
+ },
+{
+  'id': 'trade-rep-office', "related": ["blue-card", "work-permits"], "published_meta": True, "og_headline": True,
+  'type': 'article',
+  'date': '2026-12-04',
+  'practice': 'immigration',
+  'read': 3,
+  'dark_headings': True,
+  'bg': {
+   'slug': 'targovsko-predstavitelstvo-v-balgariya', "card_excerpt": "Как чуждестранните компании регистрират представителство в БТПП и при какви условия до двама представители получават продължително пребиваване.", "aside_short": "Синя карта на ЕС, единно разрешение, пребиваване на основание търговска дейност и събиране на семейството.", "keywords": "търговско представителство, регистрация в БТПП, пребиваване на представител на чуждестранно дружество, чл. 24, ал. 1, т. 6 ЗЧРБ, виза D",
+   'title': 'Търговско представителство в България: регистрация и право на пребиваване',
+   'excerpt': 'Как чуждестранните компании установяват присъствие в България и при какви условия техните представители получават продължително пребиваване.',
+   'seo_title': 'Търговско представителство в България',
+   'seo_desc': 'Как чуждестранно дружество регистрира търговско представителство в БТПП и при какви условия до двама представители получават продължително пребиваване.',
+   'schema_desc': 'Как чуждестранно дружество регистрира търговско представителство в БТПП и при какви условия до двама представители получават продължително пребиваване.',
+   'about': 'Имиграционно право',
+   'body': """
+<p>Членството в Европейския съюз, географското положение и достъпните условия за бизнес правят България привлекателна за чуждестранни компании. Един от най-лесните начини да установят присъствие тук, без да учредяват местно дружество, е търговското представителство. При определени условия то дава и основание за продължително пребиваване на представителите на дружеството.</p>
+<h2>Какво представлява търговското представителство?</h2>
+<p>Търговското представителство се регистрира в Българската търговско-промишлена палата (БТПП) по реда на Закона за насърчаване на инвестициите. То не е юридическо лице и не може да извършва търговска дейност от свое име. Основните му функции са да представя интересите на чуждестранното дружество, да проучва българския пазар, да установява контакти с потенциални партньори и да популяризира дейността на компанията.</p>
+<p>Затова формата е подходяща за компании, които искат да навлязат постепенно на пазара. Ако целта е да се сключват сделки и да се реализират приходи в България, по-подходящо е <a href="../pravni-uslugi/uchredyavane-na-eood-i-ood.html">учредяването на дружество</a> или клон.</p>
+<h2>Регистрация в БТПП</h2>
+<p>Чуждестранното дружество трябва да е надлежно регистрирано в държавата си и да представи необходимите корпоративни и удостоверителни документи, преведени и легализирани, когато това се изисква. След проверка БТПП вписва представителството и издава удостоверение за регистрацията му.</p>
+<h2>Право на пребиваване за представителите</h2>
+<p>Съгласно чл. 24, ал. 1, т. 6 от Закона за чужденците в Република България представителите на чуждестранно търговско дружество могат да получат разрешение за продължително пребиваване, когато:</p>
+<ul>
+<li>дружеството е представило документи за данъчна изрядност и удостоверение за актуално състояние;</li>
+<li>дружеството е реализирало годишен оборот най-малко 51 129 евро за всяка от двете последователни години преди регистрацията на представителството, което БТПП удостоверява въз основа на официални документи от държавата на регистрация;</li>
+<li>на това основание пребиваване получават до двама представители на едно дружество.</li>
+</ul>
+<p>Кандидатите трябва да отговарят и на общите изисквания на закона — осигурено жилище, задължителна здравна застраховка, достатъчни средства за издръжка и документ за съдимост. Процедурата обикновено включва регистрация на представителството, виза тип D, когато е необходима, и заявление за продължително пребиваване пред дирекция „Миграция“. Правото на пребиваване не възниква автоматично с регистрацията.</p>
+<h2>Подновяване: реалната дейност е от значение</h2>
+<p>При искане за продължаване на пребиваването БТПП издава ново удостоверение едва след като представителят декларира извършената дейност и изпълнението на програмата на представителството. Нужни са доказателства за офис, представителни действия или отношения с български партньори. Промените в обстоятелствата също трябва да се декларират: от дружеството — в 30-дневен срок, а от представителството пред БТПП — в 7-дневен срок.</p>
+<h2>Какво се промени от декември 2026 г.?</h2>
+<p>С изменението на Закона за чужденците (ДВ, бр. 108 от 1 декември 2026 г.):</p>
+<ul>
+<li>изискването за оборот вече е изразено в евро — 51 129 евро, равностойността на досегашните 100 000 лв.;</li>
+<li>за подновяване на разрешението чужденецът следва да е пребивавал в страната поне половината от предходния разрешен срок. Изискването се прилага и за представителите на търговски представителства и се отнася само до продължаването на срока, а не до първоначалното кандидатстване.</li>
+</ul>
+<p>Затова представителството трябва да има реална дейност, а представителят — действително да живее и работи в България, ако иска разрешението му да бъде подновено.</p>
+<h2>Как можем да съдействаме?</h2>
+<p>Адвокатско дружество Марушкина съдейства на чуждестранни компании при регистрацията на търговско представителство, подготовката на документите за пребиваване на представителите и подновяването на разрешенията. Вижте и статията ни за <a href="razreshenie-za-rabota-na-chuzhdenets-v-balgariya.html">разрешенията за работа на чужденци</a>.</p>
+<p><a href="../kontakti.html">Свържете се с нас</a> на <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Може ли търговското представителство да извършва търговска дейност?', 'Не. Представителството не е юридическо лице и не може да извършва търговска дейност от свое име. То представя интересите на чуждестранното дружество, проучва пазара и установява контакти.'), ('Колко представители могат да получат пребиваване?', 'До двама представители на едно чуждестранно дружество могат да получат разрешение за продължително пребиваване на това основание.'), ('Какъв оборот трябва да има чуждестранното дружество?', 'Най-малко 51 129 евро годишно за всяка от двете последователни години преди регистрацията на представителството.'), ('Трябва ли представителят да живее в България?', 'Да, това има значение при подновяването. След промените от декември 2026 г. представителят следва да е пребивавал в страната поне половината от предходния разрешен срок, за да бъде продължено пребиваването му. При първоначалното кандидатстване такова изискване няма.')],
+   'faq_title': 'Въпроси и отговори',
+  },
+  'en': {
+   'slug': 'trade-representative-office-bulgaria', "listing_read": "Read more", "card_excerpt": "How foreign companies register an office with the BCCI and when up to two representatives can obtain long-term residence in Bulgaria.", "aside_short": "EU Blue Card, single permit, residence based on business activity and family reunification.", "author_role": "Attorney-at-law, founder of SM Legal", "keywords": "trade representative office Bulgaria, BCCI registration, residence for representatives of a foreign company, Bulgarian Foreigners Act, type D visa",
+   'title': 'Trade Representative Office in Bulgaria: Registration and Residence Rights',
+   'excerpt': 'How foreign companies establish a presence in Bulgaria and when their representatives can obtain long-term residence.',
+   'seo_title': 'Trade Representative Office in Bulgaria',
+   'seo_desc': 'How a foreign company registers a trade representative office with the BCCI and when up to two representatives can obtain long-term residence in Bulgaria.',
+   'schema_desc': 'How a foreign company registers a trade representative office with the BCCI and when up to two representatives can obtain long-term residence in Bulgaria.',
+   'about': 'Immigration law',
+   'body': """
+<p>EU membership, a strategic location and accessible business conditions make Bulgaria attractive to foreign companies. One of the simplest ways to establish a presence here without incorporating a local company is a trade representative office. Under certain conditions, it also provides grounds for long-term residence for the company's representatives.</p>
+<h2>What is a trade representative office?</h2>
+<p>A trade representative office is registered with the Bulgarian Chamber of Commerce and Industry (BCCI) under the Investment Promotion Act. It is not a legal entity and may not carry out commercial activity in its own name. Its main functions are to represent the foreign company's interests, research the Bulgarian market, build contacts with potential partners and promote the company's business.</p>
+<p>The form therefore suits companies that wish to enter the market gradually. Where the aim is to conclude deals and generate revenue in Bulgaria, <a href="../practice-areas/company-formation-bulgaria.html">incorporating a company</a> or a branch is more appropriate.</p>
+<h2>Registration with the BCCI</h2>
+<p>The foreign company must be duly registered in its home country and submit the required corporate and certifying documents, translated and legalised where required. After review, the BCCI enters the office in its register and issues a certificate of registration.</p>
+<h2>Residence rights for representatives</h2>
+<p>Under Article 24(1)(6) of the Foreigners in the Republic of Bulgaria Act, representatives of a foreign commercial company may obtain a long-term residence permit where:</p>
+<ul>
+<li>the company has submitted evidence of tax compliance and a certificate of good standing;</li>
+<li>the company has achieved an annual turnover of at least EUR 51,129 in each of the two consecutive years preceding the registration of the office, as certified by the BCCI on the basis of official documents from the country of registration;</li>
+<li>no more than two representatives per company obtain residence on this basis.</li>
+</ul>
+<p>Applicants must also meet the general requirements of the Act — accommodation, mandatory health insurance, sufficient means of subsistence and a criminal record certificate. The procedure usually involves registering the office, a type D visa where needed, and an application for long-term residence to the Migration Directorate. The right of residence does not arise automatically upon registration.</p>
+<h2>Renewal: genuine activity matters</h2>
+<p>When an extension is requested, the BCCI issues a new certificate only after the representative declares the activity carried out and the implementation of the office's programme. Evidence of an office, representative activities or relations with Bulgarian partners is required. Changes in circumstances must also be declared: by the company within 30 days, and by the office to the BCCI within 7 days.</p>
+<h2>What changed in December 2026?</h2>
+<p>Following the amendment to the Foreigners Act (State Gazette No. 108 of 1 December 2026):</p>
+<ul>
+<li>the turnover requirement is now expressed in euro — EUR 51,129, the equivalent of the previous BGN 100,000;</li>
+<li>to renew the permit, the foreign national should have resided in Bulgaria for at least half of the previous authorised period. The requirement also applies to representatives of trade representative offices and concerns only extensions, not the first application.</li>
+</ul>
+<p>The office must therefore carry out genuine activity, and the representative must actually live and work in Bulgaria if the permit is to be renewed.</p>
+<h2>How can we help?</h2>
+<p>SM Legal — Marushkina Law Firm assists foreign companies with registering a trade representative office, preparing residence applications for their representatives and renewing permits. See also our article on <a href="work-permits-bulgaria-single-permit-or-blue-card.html">work permits for foreign nationals</a>.</p>
+<p><a href="../contact.html">Contact us</a> at <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Can a trade representative office carry out commercial activity?', "No. The office is not a legal entity and may not carry out commercial activity in its own name. It represents the foreign company's interests, researches the market and builds contacts."), ('How many representatives can obtain residence?', 'Up to two representatives of one foreign company can obtain a long-term residence permit on this basis.'), ('What turnover must the foreign company have?', 'At least EUR 51,129 per year in each of the two consecutive years preceding the registration of the office.'), ('Does the representative have to live in Bulgaria?', 'Yes, this matters on renewal. Following the December 2026 amendments, the representative should have resided in Bulgaria for at least half of the previous authorised period for the residence to be extended. There is no such requirement for the first application.')],
+   'faq_title': 'Questions and answers',
+  },
+ }
 ]

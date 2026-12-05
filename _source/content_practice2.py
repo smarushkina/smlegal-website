@@ -129,7 +129,7 @@ PRACTICES_2 = [
  }
 },
 {
- "key": "ip", "icon": "mark",
+ "key": "ip", "lastmod": "2026-11-20", "icon": "mark",
  "bg": {
   "slug": "intelektualna-sobstvenost",
   "title": "Интелектуална собственост",

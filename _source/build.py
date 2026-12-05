@@ -4,6 +4,8 @@ import os, json, shutil, html, datetime, posixpath
 from content_practice1 import PRACTICES_1
 from content_practice2 import PRACTICES_2
 from content_insights import INSIGHTS
+from content_seo import TITLES, DESCRIPTIONS
+from content_services import SERVICES
 
 SITE = "https://smlegal.bg"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,9 +13,11 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
 PRACTICES = PRACTICES_1 + PRACTICES_2
 NEW_KEYS = {"startups", "tax", "compliance"}
 EMAIL = "smarushkina@smlegal.bg"
+PHONE = "+359898648762"
+PHONE_DISPLAY = "+359 898 648 762"
 # Google Analytics 4 measurement ID (e.g. "G-XXXXXXX"). Leave empty to run without analytics.
 # Analytics loads ONLY after the visitor accepts analytics cookies in the cookie banner.
-GA_ID = ""
+GA_ID = "G-KCST8VZMFH"
 TODAY = datetime.date(2026, 10, 6).isoformat()
 P = {p["key"]: p for p in PRACTICES}
 import hashlib
@@ -23,7 +27,8 @@ def _ver(*files):
     for f in files:
         with open(os.path.join(ROOT, f), "rb") as fh: h.update(fh.read())
     return h.hexdigest()[:10]
-CSS_VER = _ver("assets/css/style.css", "assets/css/fonts.css")
+CSS_VER = _ver("assets/css/style.css")
+FONTS_VER = _ver("assets/css/fonts.css")
 JS_VER = _ver("assets/js/main.js")
 esc = html.escape
 
@@ -37,6 +42,8 @@ ROUTES = {
  "contact":  {"bg": "kontakti.html",       "en": "en/contact.html"},
  "privacy":  {"bg": "poveritelnost.html",  "en": "en/privacy.html"},
 }
+def service_path(svc, lang):
+    return ("pravni-uslugi/" if lang == "bg" else "en/practice-areas/") + svc[lang]["slug"] + ".html"
 def practice_path(key, lang):
     return ("pravni-uslugi/" if lang == "bg" else "en/practice-areas/") + P[key][lang]["slug"] + ".html"
 def post_path(post, lang):
@@ -58,7 +65,7 @@ T = {
   "all_posts": "Всички публикации", "news": "Новина", "article": "Статия", "min": "мин. четене",
   "services": "Обхват на правната помощ", "approach": "Нашият подход", "faq": "Често задавани въпроси", "other_areas": "Други практики",
   "related": "Свързани публикации", "new": "Ново", "address": "ул. „Добротица Деспот“ 41, София 1612",
-  "address_l": "Адрес", "email_l": "Имейл", "hours_l": "Работно време", "hours": "Понеделник – петък, 9:30 – 18:00 ч.",
+  "address_l": "Адрес", "updated": "Актуализирано", "published": "Публикувано", "featured": "Конкретна услуга", "practice_area": "Област на практика", "email_l": "Имейл", "phone_l": "Телефон", "hours_l": "Работно време", "hours": "Понеделник – петък, 9:30 – 18:00 ч.",
   "langs_l": "Езици на обслужване", "langs": "български, английски",
   "foot_about": "Ние посвещаваме времето, работата и усилията си, за да продължава вашият бизнес да расте.",
   "foot_practices": "Правни услуги", "foot_firm": "Кантората", "foot_visit": "Посетете ни",
@@ -82,7 +89,7 @@ T = {
   "all_posts": "All insights", "news": "News", "article": "Article", "min": "min read",
   "services": "Our services", "approach": "Our approach", "faq": "Frequently asked questions", "other_areas": "Other practice areas",
   "related": "Related insights", "new": "New", "address": "41 Dobrotitsa Despot Str., Sofia 1612, Bulgaria",
-  "address_l": "Address", "email_l": "Email", "hours_l": "Office hours", "hours": "Monday – Friday, 9:30 am – 6:00 pm",
+  "address_l": "Address", "updated": "Updated", "published": "First published", "featured": "Featured service", "practice_area": "Practice area", "email_l": "Email", "phone_l": "Phone", "hours_l": "Office hours", "hours": "Monday – Friday, 9:30 am – 6:00 pm",
   "langs_l": "Languages", "langs": "Bulgarian, English",
   "foot_about": "We dedicate our time, work and efforts to keep your business growing.",
   "foot_practices": "Practice areas", "foot_firm": "The firm", "foot_visit": "Visit us",
@@ -137,6 +144,7 @@ ICONS = {
  "gavel": '<path d="m14 4 6 6M11 7l6 6M12.5 5.5l-4 4 6 6 4-4M9.5 12.5 3 19l2 2 6.5-6.5M13 21h8"/>',
  "pin": '<path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
  "mail": '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/>',
+ "phone": '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
  "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
  "chat": '<path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9.5h8M8 12.5h5"/>',
  "up": '<path d="M12 19V5M5 12l7-7 7 7"/>',
@@ -159,7 +167,9 @@ def org_schema():
      "@type": ["LegalService", "Organization"], "@id": ORG_ID,
      "name": "SM Legal — Marushkina Law Firm", "alternateName": ["SM Legal", "Адвокатско дружество Марушкина"],
      "url": SITE + "/", "logo": SITE + "/assets/img/brand/logo-dark.svg", "image": SITE + "/assets/img/og-image.png",
-     "email": EMAIL, "priceRange": "€€",
+     "email": EMAIL, "telephone": PHONE,
+     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "18:00"}],
+     "priceRange": "€€",
      "address": {"@type": "PostalAddress", "streetAddress": "ул. Добротица Деспот 41", "addressLocality": "София",
                  "postalCode": "1612", "addressCountry": "BG"},
      "areaServed": ["BG", "EU"], "knowsLanguage": ["bg", "en"],
@@ -167,8 +177,9 @@ def org_schema():
      "knowsAbout": [P[k]["en"]["title"] for k in P],
     }
 
-def head(lang, path, title, desc, alt_path=None, og_type="website", schema=None, noindex=False):
+def head(lang, path, title, desc, alt_path=None, og_type="website", schema=None, noindex=False, og_image=None, og_title=None, published_time=None, og_image_alt=None):
     t = T[lang]
+    title = TITLES.get(path, title); desc = DESCRIPTIONS.get(path, desc)
     alt_lang = "en" if lang == "bg" else "bg"
     links = [f'<link rel="canonical" href="{url(path)}">']
     if alt_path:
@@ -179,7 +190,7 @@ def head(lang, path, title, desc, alt_path=None, og_type="website", schema=None,
                   f'<link rel="alternate" hreflang="x-default" href="{url(bgp)}">']
     css = rel(path, "assets/css/style.css") + "?v=" + CSS_VER
     fav = rel(path, "assets/img/favicon.svg")
-    ogimg = SITE + "/assets/img/og-image.png"
+    ogimg = og_image or (SITE + "/assets/img/og-image.png")
     graph = [org_schema()] + (schema or [])
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     robots = '<meta name="robots" content="noindex, follow">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'
@@ -193,12 +204,12 @@ def head(lang, path, title, desc, alt_path=None, og_type="website", schema=None,
 <meta name="description" content="{esc(desc)}">
 {robots}
 {chr(10).join(links)}
-<meta property="og:type" content="{og_type}">
+<meta property="og:type" content="{og_type}">{chr(10) + '<meta property="article:published_time" content="' + published_time + '">' if published_time else ""}
 <meta property="og:site_name" content="SM Legal">
-<meta property="og:title" content="{esc(title)}">
+<meta property="og:title" content="{esc(og_title or title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url(path)}">
-<meta property="og:image" content="{ogimg}">
+<meta property="og:image" content="{ogimg}">{chr(10) + '<meta property="og:image:alt" content="' + esc(og_image_alt) + '">' if og_image_alt else ""}{chr(10) + '<meta name="twitter:image" content="' + ogimg + '">' if og_image else ""}
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{t['locale']}">
 <meta name="twitter:card" content="summary_large_image">
@@ -206,7 +217,7 @@ def head(lang, path, title, desc, alt_path=None, og_type="website", schema=None,
 <link rel="icon" href="{fav}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{rel(path, 'assets/img/apple-touch-icon.png')}">
 <link rel="preload" href="{rel(path, 'assets/fonts/raleway-cyrillic-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{rel(path, 'assets/css/fonts.css')}?v={CSS_VER}">
+<link rel="stylesheet" href="{rel(path, 'assets/css/fonts.css')}?v={FONTS_VER}">
 <link rel="stylesheet" href="{css}">
 <script type="application/ld+json">
 {ld}
@@ -259,6 +270,7 @@ def footer(lang, path):
    <div class="foot-contact-col"><h4>{t['foot_visit']}</h4>
     <p class="foot-addr">{icon('pin')}<span>{t['address']}</span></p>
     <p class="foot-addr">{icon('mail')}<a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    <p class="foot-addr">{icon('phone')}<a href="tel:{PHONE}">{PHONE_DISPLAY}</a></p>
    </div>
    <div><h4>{t['foot_firm']}</h4><ul>{firm}</ul></div>
   </div>
@@ -304,10 +316,11 @@ def crumbs(lang, path, trail):
         {"@type": "ListItem", "position": i + 1, "name": label, "item": url(p or path)} for i, (label, p) in enumerate(full)]}
     return f'<nav class="crumbs" aria-label="breadcrumb"><ol>{"".join(lis)}</ol></nav>', schema
 
-def page_hero(lang, path, trail, h1, sub, eyebrow=""):
+def page_hero(lang, path, trail, h1, sub, eyebrow="", compact=False):
     c, s = crumbs(lang, path, trail)
     eb = f'<span class="eyebrow">{esc(eyebrow)}</span>' if eyebrow else ""
-    return f'<section class="page-hero dark"><div class="wrap">{c}{eb}<h1>{esc(h1)}</h1>{"<p>"+esc(sub)+"</p>" if sub else ""}</div></section>', s
+    cls = "page-hero page-hero--compact dark" if compact else "page-hero dark"
+    return f'<section class="{cls}"><div class="wrap">{c}{eb}<h1>{esc(h1)}</h1>{"<p>"+esc(sub)+"</p>" if sub else ""}</div></section>', s
 
 def cta_band(lang, path):
     t = T[lang]
@@ -328,16 +341,23 @@ def practice_card(p, lang, path):
     return f"""<article class="card reveal{new}">{badge}{icon(p['icon'], 'card__icon')}
 <h3><a href="{rel(path, practice_path(p['key'], lang))}">{esc(d['title'])}</a></h3><p>{esc(d['short'])}</p><span class="link-arrow">{t['more']}</span></article>"""
 
-def post_card(post, lang, path):
+def post_card(post, lang, path, listing=False):
     t = T[lang]
     d = post[lang]
     typ = t["news"] if post["type"] == "news" else t["article"]
     return f"""<article class="post reveal" data-type="{post['type']}" data-practice="{post['practice']}"><div class="post__top"></div><div class="post__body">
-<div class="post__meta"><span class="badge">{typ}</span><time datetime="{post['date']}">{fmt_date(post['date'], lang)}</time></div>
-<h3><a href="{rel(path, post_path(post, lang))}">{esc(d['title'])}</a></h3><p>{esc(d['excerpt'])}</p><span class="link-arrow">{t['read']}</span></div></article>"""
+<div class="post__meta"><span class="badge">{typ}</span>{card_date(post, lang)}</div>
+<h3><a href="{rel(path, post_path(post, lang))}">{esc(d['title'])}</a></h3><p>{esc(d.get('card_excerpt', d['excerpt']))}</p><span class="link-arrow">{d.get('listing_read', t['read']) if listing else t['read']}</span></div></article>"""
+
+def card_date(post, lang):
+    m = post.get("modified")
+    if m and m != post["date"]:
+        return f'<time datetime="{m}">{T[lang]["updated"]}: {fmt_date(m, lang)}</time>'
+    return f'<time datetime="{post["date"]}">{fmt_date(post["date"], lang)}</time>'
 
 def sorted_posts():
-    return sorted(INSIGHTS, key=lambda x: x["date"], reverse=True)
+    """Newest first; a post that was updated counts from its update date."""
+    return sorted(INSIGHTS, key=lambda x: (x.get("modified", x["date"]), x["date"]), reverse=True)
 
 PAGES = []  # (path, html, lang, alt_path, lastmod)
 def emit(path, html_doc, lang=None, alt=None, lastmod=TODAY, sitemap=True):
@@ -427,9 +447,8 @@ def build_home(lang):
  <div class="hero__copy reveal"><span class="eyebrow">{h['eyebrow']}</span><h1>{h['h1']}</h1><p class="lead">{h['lead']}</p>
  <div class="hero__cta"><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a><a class="btn btn--ghost" href="{rel(path, ROUTES['practice'][lang])}">{t['all_practices']}</a></div></div>
 </div></section>
-<section class="mottos"><div class="wrap mottos__grid">{''.join(f'<figure class="motto reveal{" motto--dark" if i==1 else ""}"><figcaption>{esc(lbl)}</figcaption><blockquote>{esc(x)}</blockquote></figure>' for i,(lbl,x) in enumerate(zip(h['motto_labels'], h['slogans'])))}</div></section>
 <section class="section"><div class="wrap grid-2">
- <div class="reveal"><span class="eyebrow">{h['about_eb']}</span><h2>{h['about_h']}</h2>{''.join('<p>'+esc(x)+'</p>' for x in h['about_p'])}
+ <div class="reveal"><span class="eyebrow">{h['about_eb']}</span><h2>{h['about_h']}</h2>
  <a class="link-arrow" href="{rel(path, ROUTES['about'][lang])}">{t['more']}</a></div>
  <div class="values reveal">{''.join(f'<div class="value"><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for a,b in h['values'])}</div>
 </div></section>
@@ -503,16 +522,20 @@ ABOUT = {
    ("How we work", ["Every engagement starts with a clear definition of the task, timeline and fees. We offer hourly rates, fixed fees for defined services and retainer arrangements for clients with ongoing needs."])],
   "facts": [("11", "areas of business law"), ("2", "working languages — BG / EN"), ("1", "business day response time"), ("100%", "business focus")]},
 }
+def mottos(h, cls="mottos"):
+    return f'''<section class="{cls}"><div class="wrap mottos__grid">{''.join(f'<figure class="motto reveal{" motto--dark" if i==1 else ""}"><figcaption>{esc(lbl)}</figcaption><blockquote>{esc(x)}</blockquote></figure>' for i,(lbl,x) in enumerate(zip(h['motto_labels'], h['slogans'])))}</div></section>'''
+
 def build_about(lang):
     a = ABOUT[lang]; t = T[lang]; h = HOME[lang]
     path = ROUTES["about"][lang]; alt = ROUTES["about"]["en" if lang == "bg" else "bg"]
-    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"])
+    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"], compact=True)
     out = head(lang, path, a["title"], a["desc"], alt, schema=[bc, {"@type": "AboutPage", "url": url(path), "name": a["h1"], "about": {"@id": ORG_ID}}, person_schema(lang, path)])
     out += header(lang, path, "about", alt) + hero
+    out += team_block(lang, path)
     out += '<section class="section"><div class="wrap">'
     out += '<div class="about-cols">' + "".join(f'<article class="about-col reveal"><h2>{esc(hh)}</h2>{"".join("<p>"+esc(p)+"</p>" for p in ps)}</article>' for hh, ps in a["blocks"]) + '</div>'
     out += '</div></section>'
-    out += team_block(lang, path)
+    out += mottos(h, "mottos mottos--about")
     out += f'<section class="section section--sand"><div class="wrap"><div class="sec-head sec-head--center"><span class="eyebrow">{h["q_eb"]}</span><h2>{h["q_h"]}</h2></div>{slider(lang)}</div></section>'
     out += clients_band(lang)
     out += cta_band(lang, path) + footer(lang, path)
@@ -550,6 +573,8 @@ def practice_hub(lang, path):
         svc = "".join(f"<li>{esc(s_)}</li>" for s_ in d["services"])
         q, ans = d["faq"][0]
         rel_posts = [y for y in sorted_posts() if y["practice"] == key]
+        if p.get("hub_related"):
+            rel_posts = [y for y in INSIGHTS if y["id"] == p["hub_related"]]
         relh = ""
         if rel_posts:
             y = rel_posts[0]
@@ -573,7 +598,7 @@ def practice_hub(lang, path):
 def build_practice_index(lang):
     a = PR_INDEX[lang]
     path = ROUTES["practice"][lang]; alt = ROUTES["practice"]["en" if lang == "bg" else "bg"]
-    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"])
+    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"], compact=True)
     il = {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url(practice_path(p["key"], lang)), "name": p[lang]["title"]} for i, p in enumerate(PRACTICES)]}
     out = head(lang, path, a["title"], a["desc"], alt, schema=[bc, il])
     out += header(lang, path, "practice", alt) + hero
@@ -594,7 +619,14 @@ def build_practice(p, lang):
     out = head(lang, path, title, d["meta"], alt, schema=[bc, svc_schema, faq_schema])
     out += header(lang, path, "practice", alt) + hero
     related = [x for x in sorted_posts() if x["practice"] == p["key"]]
+    if "related_posts" in p:
+        byid = {y["id"]: y for y in INSIGHTS}
+        related = [byid[i] for i in p["related_posts"]]
     others = "".join(f'<li><a href="{rel(path, practice_path(o["key"], lang))}"{" aria-current=page" if o is p else ""}>{esc(o[lang]["title"])}</a></li>' for o in PRACTICES)
+    feats = [v for v in SERVICES if v["parent"] == p["key"]]
+    feat_html = ""
+    if feats:
+        feat_html = f'<div class="aside-box"><h3>{t["featured"]}</h3><ul>' + "".join(f'<li><a href="{rel(path, service_path(v, lang))}">{esc(v[lang]["title"])}</a></li>' for v in feats) + '</ul></div>\n '
     rel_html = ""
     if related:
         rel_html = f'<div class="aside-box"><h3>{t["related"]}</h3><ul>' + "".join(f'<li><a href="{rel(path, post_path(x, lang))}">{esc(x[lang]["title"])}</a></li>' for x in related) + '</ul></div>'
@@ -610,12 +642,41 @@ def build_practice(p, lang):
 </div>
 <aside class="aside">
  <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
- {rel_html}
+ {feat_html}{rel_html}
  <div class="aside-box"><h3>{t['other_areas']}</h3><ul>{others}</ul></div>
 </aside>
 </div></section>"""
     out += cta_band(lang, path) + footer(lang, path)
-    emit(path, out, lang, alt)
+    emit(path, out, lang, alt, lastmod=p.get("lastmod", TODAY))
+
+# ---- specific services (detailed pages under a practice area)
+def build_service(v, lang):
+    t = T[lang]; d = v[lang]; pr = P[v["parent"]]
+    path = service_path(v, lang); alt = service_path(v, "en" if lang == "bg" else "bg")
+    idx = ROUTES["practice"][lang]; parent = practice_path(pr["key"], lang)
+    hero, bc = page_hero(lang, path, [(PR_INDEX[lang]["h1"], idx), (pr[lang]["title"], parent), (d["title"], path)], d["title"], d["lead"], PR_INDEX[lang]["h1"])
+    faq_schema = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}
+    svc_schema = {"@type": "Service", "name": d["title"], "serviceType": d["title"], "description": d["schema_desc"], "provider": {"@id": ORG_ID},
+                  "areaServed": {"@type": "Country", "name": "Bulgaria"}, "url": url(path),
+                  "hasOfferCatalog": {"@type": "OfferCatalog", "name": d["title"], "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s}} for s in d["offers"]]}}
+    out = head(lang, path, d["seo_title"], d["desc"], alt, schema=[bc, svc_schema, faq_schema])
+    out += header(lang, path, "practice", alt) + hero
+    byid = {y["id"]: y for y in INSIGHTS}
+    rel_html = ""
+    if d["related"]:
+        rel_html = f'\n <div class="aside-box"><h3>{t["related"]}</h3><ul>' + "".join(f'<li><a href="{rel(path, post_path(byid[i], lang))}">{esc(label)}</a></li>' for i, label in d["related"]) + '</ul></div>'
+    out += f"""<section class="section"><div class="wrap article-wrap">
+<div class="prose prose--darkh">{d['body']}
+ <h2>{t['faq']}</h2>
+ <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in d['faq'])}</div>
+</div>
+<aside class="aside">
+ <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
+ <div class="aside-box"><h3>{t['practice_area']}</h3><ul><li><a href="{rel(path, parent)}">{esc(pr[lang]['title'])}</a></li></ul></div>{rel_html}
+</aside>
+</div></section>"""
+    out += cta_band(lang, path) + footer(lang, path)
+    emit(path, out, lang, alt, lastmod=v.get("lastmod", TODAY))
 
 # ---- team
 TEAM = {
@@ -661,22 +722,32 @@ INS = {
         "desc": "Legal articles and news from SM Legal: legislative updates and practical guidance on Bulgarian corporate law, venture capital, immigration, compliance and intellectual property.",
         "h1": "Insights", "sub": "Articles, analysis and news on legislative changes that affect your business."},
 }
+# practice filters on the insights page, in display order (practices of new posts are appended automatically)
+INSIGHT_FILTERS = ["employment", "immigration", "compliance", "corporate", "vc", "ip"]
+
 def build_insights_index(lang):
     a = INS[lang]; t = T[lang]
     path = ROUTES["insights"][lang]; alt = ROUTES["insights"]["en" if lang == "bg" else "bg"]
-    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"])
+    hero, bc = page_hero(lang, path, [(a["h1"], path)], a["h1"], a["sub"], compact=True)
     blog = {"@type": "Blog", "name": a["h1"] + " — SM Legal", "url": url(path), "inLanguage": lang, "publisher": {"@id": ORG_ID},
             "blogPost": [{"@type": "BlogPosting", "headline": x[lang]["title"], "url": url(post_path(x, lang)), "datePublished": x["date"]} for x in sorted_posts()]}
     out = head(lang, path, a["title"], a["desc"], alt, schema=[bc, blog])
     out += header(lang, path, "insights", alt) + hero
-    used = []
+    used = list(INSIGHT_FILTERS)
     for x in sorted_posts():
         if x["practice"] not in used: used.append(x["practice"])
     fbtn = f'<button type="button" data-filter="all" aria-pressed="true">{t["filter_all"]}</button><button type="button" data-filter="news" aria-pressed="false">{t["filter_news"]}</button><button type="button" data-filter="article" aria-pressed="false">{t["filter_articles"]}</button>'
     fbtn += "".join(f'<button type="button" data-filter="{k}" aria-pressed="false">{esc(P[k][lang]["title"])}</button>' for k in used)
-    out += f'<section class="section"><div class="wrap"><div class="filters" role="toolbar">{fbtn}</div><div class="posts">{"".join(post_card(x, lang, path) for x in sorted_posts())}</div></div></section>'
+    out += f'<section class="section"><div class="wrap"><div class="filters" role="toolbar">{fbtn}</div><div class="posts">{"".join(post_card(x, lang, path, listing=True) for x in sorted_posts())}</div></div></section>'
     out += cta_band(lang, path) + footer(lang, path)
-    emit(path, out, lang, alt)
+    emit(path, out, lang, alt, lastmod=max(x.get("modified", x["date"]) for x in INSIGHTS))
+
+def post_dates(x, lang):
+    """Publication date; when the post was updated later, show the update date first and the original date after it."""
+    t = T[lang]; m = x.get("modified")
+    if m and m != x["date"]:
+        return f'<time datetime="{m}">{t["updated"]}: {fmt_date(m, lang)}</time><span>{t["published"]}: {fmt_date(x["date"], lang)}</span>'
+    return f'<time datetime="{x["date"]}">{fmt_date(x["date"], lang)}</time>'
 
 def build_post(x, lang):
     t = T[lang]; d = x[lang]
@@ -684,35 +755,43 @@ def build_post(x, lang):
     idx = ROUTES["insights"][lang]
     typ = t["news"] if x["type"] == "news" else t["article"]
     c, bc = crumbs(lang, path, [(INS[lang]["h1"], idx), (d["title"], path)])
-    art = {"@type": "NewsArticle" if x["type"] == "news" else "Article", "headline": d["title"], "description": d["excerpt"],
-           "datePublished": x["date"], "dateModified": x["date"], "inLanguage": lang, "mainEntityOfPage": url(path),
-           "image": SITE + "/assets/img/og-image.png", "author": {"@id": PERSON_ID, "@type": "Person", "name": t["author"]},
-           "publisher": {"@id": ORG_ID}, "about": P[x["practice"]][lang]["title"]}
+    modified = x.get("modified", x["date"])
+    img = SITE + "/assets/img/" + d["og_image"] if d.get("og_image") else SITE + "/assets/img/og-image.png"
+    art = {"@type": "NewsArticle" if x["type"] == "news" else "Article", "headline": d["title"], "description": d.get("schema_desc", d["excerpt"]),
+           "datePublished": x["date"], "dateModified": modified, "inLanguage": lang, "mainEntityOfPage": url(path),
+           "image": img, "author": {"@id": PERSON_ID, "@type": "Person", "name": t["author"]},
+           "publisher": {"@id": ORG_ID}, "about": d.get("about", P[x["practice"]][lang]["title"])}
+    if d.get("keywords"): art["keywords"] = d["keywords"]
     # optional per-post SEO overrides and FAQ block (rendered separately, with FAQPage schema)
     schema = [bc, art]
     faq_html = ""
     if d.get("faq"):
         schema.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]})
         faq_html = f'<h2>{esc(d.get("faq_title", t["faq"]))}</h2>\n<div class="faq">' + "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in d["faq"]) + '</div>\n'
-    out = head(lang, path, d.get("seo_title", d["title"]) + " | SM Legal", d.get("seo_desc", d["excerpt"]), alt, og_type="article", schema=schema)
+    out = head(lang, path, d.get("seo_title", d["title"]) + " | SM Legal", d.get("seo_desc", d["excerpt"]), alt, og_type="article", schema=schema, og_image=img if d.get("og_image") else None,
+               og_title=d["title"] if x.get("og_headline") else None, og_image_alt=d.get("og_image_alt"), published_time=x["date"] if x.get("published_meta") else None)
     out += header(lang, path, "insights", alt)
     out += '<div class="read-progress" aria-hidden="true"><span></span></div>'
     out += f"""<section class="page-hero dark"><div class="wrap">{c}
-<div class="post__meta" style="color:#bdb8b1"><span class="badge">{typ}</span><time datetime="{x['date']}">{fmt_date(x['date'], lang)}</time><span>{x['read']} {t['min']}</span></div>
+<div class="post__meta" style="color:#bdb8b1"><span class="badge">{typ}</span>{post_dates(x, lang)}<span>{x['read']} {t['min']}</span></div>
 <h1>{esc(d['title'])}</h1><p>{esc(d['excerpt'])}</p></div></section>"""
-    others = [y for y in sorted_posts() if y is not x][:3]
+    if x.get("related"):
+        byid = {y["id"]: y for y in INSIGHTS}
+        others = [byid[i] for i in x["related"]]
+    else:
+        others = [y for y in sorted_posts() if y is not x][:3]
     pr = P[x["practice"]]
     out += f"""<section class="section"><div class="wrap article-wrap">
 <article class="prose{' prose--darkh' if x.get('dark_headings') else ''}">{d['body']}
 {faq_html}<p class="disclaimer">{t['disclaimer']}</p>
-<p style="font-size:.9rem;color:var(--muted)"><strong style="color:var(--ink)">{t['author']}</strong> — {t['author_role']}</p></article>
+<p style="font-size:.9rem;color:var(--muted)"><a href="{rel(path, ROUTES['about'][lang])}#{'ekip' if lang == 'bg' else 'team'}" rel="author"><strong style="color:var(--ink)">{t['author']}</strong></a> — {d.get('author_role', t['author_role'])}</p></article>
 <aside class="aside">
  <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
- <div class="aside-box"><h3>{esc(pr[lang]['title'])}</h3><p style="font-size:.92rem;color:var(--muted)">{esc(pr[lang]['short'])}</p><a class="link-arrow" href="{rel(path, practice_path(pr['key'], lang))}">{t['more']}</a></div>
+ <div class="aside-box"><h3>{esc(pr[lang]['title'])}</h3><p style="font-size:.92rem;color:var(--muted)">{esc(d.get('aside_short', pr[lang]['short']))}</p><a class="link-arrow" href="{rel(path, practice_path(pr['key'], lang))}">{t['more']}</a></div>
 </aside></div></section>
 <section class="section section--white"><div class="wrap"><div class="sec-head"><span class="eyebrow">{t['related']}</span></div><div class="posts">{''.join(post_card(y, lang, path) for y in others)}</div></div></section>"""
     out += footer(lang, path)
-    emit(path, out, lang, alt, lastmod=x["date"])
+    emit(path, out, lang, alt, lastmod=modified)
 
 # ---- contact
 CONTACT = {
@@ -753,6 +832,7 @@ def build_contact(lang):
  <ul class="info-list">
   <li>{icon('pin')}<div><strong>{t['address_l']}</strong>{t['address']}<br><a class="link-arrow" href="{maps}" target="_blank" rel="noopener">{a['map']}</a></div></li>
   <li>{icon('mail')}<div><strong>{t['email_l']}</strong><a href="mailto:{EMAIL}">{EMAIL}</a></div></li>
+  <li>{icon('phone')}<div><strong>{t['phone_l']}</strong><a href="tel:{PHONE}">{PHONE_DISPLAY}</a></div></li>
   <li>{icon('clock')}<div><strong>{t['hours_l']}</strong>{t['hours']}</div></li>
  </ul>
 </div>
@@ -817,6 +897,13 @@ def build_404():
     out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">', 1)
     emit(path, out, sitemap=False)
 
+# old address -> new address, <title> of the redirect page
+REDIRECTS = [
+ ("ekip.html", "za-nas.html#ekip", "SM Legal"),
+ ("en/team.html", "en/about.html#team", "SM Legal"),
+ ("en/insights/commercial-representative-office-bulgaria.html", "en/insights/trade-representative-office-bulgaria.html", "Trade Representative Office in Bulgaria | SM Legal"),
+]
+
 # ---------------------------------------------------------------- write
 def write_all():
     if os.path.exists(OUT):
@@ -828,6 +915,7 @@ def write_all():
         build_home(lang); build_about(lang); build_practice_index(lang)
         build_insights_index(lang); build_contact(lang); build_privacy(lang)
         for p in PRACTICES: build_practice(p, lang)
+        for v in SERVICES: build_service(v, lang)
         for x in INSIGHTS: build_post(x, lang)
     build_404()
     for pg in PAGES:
@@ -854,15 +942,19 @@ def write_all():
     # GitHub Pages: custom domain + no Jekyll processing
     open(os.path.join(OUT, "CNAME"), "w").write(SITE.split("//")[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
-    # former Team pages -> About (GitHub Pages has no server-side redirects)
-    for old, new in (("ekip.html", "za-nas.html#ekip"), ("en/team.html", "en/about.html#team")):
+    # moved pages -> new address (GitHub Pages has no server-side redirects): noindex + canonical + meta refresh
+    for old, new, rtitle in REDIRECTS:
         target = url(new)
         os.makedirs(os.path.dirname(os.path.join(OUT, old)) or OUT, exist_ok=True)
         open(os.path.join(OUT, old), "w", encoding="utf-8").write(
-            f'<!doctype html><html><head><meta charset="utf-8"><title>SM Legal</title>'
+            f'<!doctype html><html><head><meta charset="utf-8"><title>{esc(rtitle)}</title>'
             f'<meta name="robots" content="noindex"><link rel="canonical" href="{target}">'
             f'<meta http-equiv="refresh" content="0; url={target}"></head>'
             f'<body><a href="{target}">{target}</a></body></html>\n')
+    # hand-maintained files copied as they are (e.g. llms.txt for AI search engines)
+    sdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
+    for name in os.listdir(sdir):
+        shutil.copy2(os.path.join(sdir, name), os.path.join(OUT, name))
     print(len(PAGES), "pages")
 
 def publish():
