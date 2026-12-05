@@ -795,7 +795,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .hub__tabs .hub__n{color:var(--rose-ink)}
 @keyframes hubTabIn{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
 @media (prefers-reduced-motion:no-preference){
-  .hub__tabs button{animation:hubTabIn .5s var(--ease) both}
+  .hub__tabs button{animation:hubTabIn .5s var(--ease) backwards}
   .hub__tabs button:nth-child(2){animation-delay:.04s}.hub__tabs button:nth-child(3){animation-delay:.08s}.hub__tabs button:nth-child(4){animation-delay:.12s}
   .hub__tabs button:nth-child(5){animation-delay:.16s}.hub__tabs button:nth-child(6){animation-delay:.2s}.hub__tabs button:nth-child(7){animation-delay:.24s}
   .hub__tabs button:nth-child(8){animation-delay:.28s}.hub__tabs button:nth-child(9){animation-delay:.32s}.hub__tabs button:nth-child(10){animation-delay:.36s}
