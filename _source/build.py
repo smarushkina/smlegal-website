@@ -346,7 +346,7 @@ def emit(path, html_doc, lang=None, alt=None, lastmod=TODAY, sitemap=True):
 # ---------------------------------------------------------------- pages
 HOME = {
  "bg": {
-  "title": "SM Legal — Адвокатско дружество Марушкина | Бизнес адвокат в София",
+  "title": "SM Legal - Адвокатско дружество Марушкина | Бизнес адвокат в София",
   "desc": "SM Legal — адвокатска кантора в София с практика в бизнес правото: търговско и корпоративно право, рисков капитал, стартъпи, трудово и имиграционно право, данъци, корпоративно съответствие, защита на личните данни, търговски марки и спорове.",
   "eyebrow": "Адвокатска кантора · София",
   "h1": "Правна сигурност <em>на всеки етап</em> от развитието на вашия бизнес",
@@ -381,7 +381,7 @@ HOME = {
   "partners_h": "Партньори и клиенти",
  },
  "en": {
-  "title": "SM Legal — Marushkina Law Firm | Business Lawyer in Sofia, Bulgaria",
+  "title": "SM Legal - Marushkina Law Firm | Business Lawyer in Sofia, Bulgaria",
   "desc": "SM Legal is a business law firm in Sofia, Bulgaria: corporate and commercial law, venture capital, start-ups, employment and immigration, tax, compliance, GDPR, trade marks and disputes.",
   "eyebrow": "Law firm · Sofia, Bulgaria",
   "h1": "Legal solutions that keep your business <em>moving</em> forward",
@@ -486,7 +486,7 @@ def partners(lang, path):
 
 # ---- about
 ABOUT = {
- "bg": {"title": "За нас | SM Legal — Адвокатско дружество Марушкина",
+ "bg": {"title": "За нас | SM Legal - Адвокатско дружество Марушкина",
   "desc": "Запознайте се с SM Legal — адвокатска кантора в София с практика в бизнес правото: мисия, ценности и начин на работа с български и международни клиенти.",
   "h1": "За SM Legal", "sub": "Адвокатска кантора с практика в бизнес правото, която съпровожда своите клиенти на всеки етап от тяхното развитие.",
   "blocks": [
@@ -494,7 +494,7 @@ ABOUT = {
    ("Кои са нашите клиенти", ["Работим с основатели на стартиращи и технологични компании, инвеститори и фондове за рисков капитал, малки и средни предприятия, чуждестранни дружества, които навлизат на българския пазар, както и с физически лица — предприемачи, управители и висококвалифицирани специалисти, които се установяват в България."]),
    ("Как работим", ["Всяко ангажиране започва с ясно определяне на предмета на възложената работа, сроковете и възнаграждението. Предлагаме почасово възнаграждение, фиксирано възнаграждение за определени услуги и абонаментно правно обслужване за клиенти с постоянни нужди."])],
   "facts": [("11", "области на бизнес правото"), ("2", "езика на обслужване — BG / EN"), ("1", "работен ден — срок за отговор"), ("100%", "фокус върху бизнеса")]},
- "en": {"title": "About Us | SM Legal — Marushkina Law Firm",
+ "en": {"title": "About Us | SM Legal - Marushkina Law Firm",
   "desc": "Meet SM Legal — a Sofia law firm focused on business law. Our mission, values and way of working with Bulgarian and international clients.",
   "h1": "About SM Legal", "sub": "A law firm built to support businesses at every stage of their development.",
   "blocks": [
@@ -520,10 +520,10 @@ def build_about(lang):
 
 # ---- practice index & pages
 PR_INDEX = {
- "bg": {"title": "Правни услуги за бизнеса | SM Legal — адвокат в София",
+ "bg": {"title": "Правни услуги за бизнеса | SM Legal - адвокат в София",
         "desc": "Правни услуги на SM Legal: търговско и корпоративно право, рисков капитал, стартъпи и ИТ, трудово и имиграционно право, данъци и ДДС, корпоративно съответствие и AML, защита на личните данни, интелектуална собственост, недвижими имоти и спорове.",
         "h1": "Правни услуги", "sub": "Цялостно правно обслужване на бизнеса — от учредяването на дружеството и привличането на инвестиции до регулаторното съответствие и защитата на интересите на клиента при спорове."},
- "en": {"title": "Practice Areas | SM Legal — Business Lawyer in Sofia",
+ "en": {"title": "Practice Areas | SM Legal - Business Lawyer in Sofia",
         "desc": "SM Legal practice areas: corporate and commercial law, venture capital, start-ups and technology, employment, immigration, tax and VAT, compliance and AML, GDPR, IP, real estate and disputes.",
         "h1": "Practice Areas", "sub": "Comprehensive legal support for businesses — from incorporation and investment to regulatory compliance and dispute resolution."},
 }
@@ -619,14 +619,14 @@ def build_practice(p, lang):
 
 # ---- team
 TEAM = {
- "bg": {"title": "Екип — адв. Силвия Марушкина | SM Legal",
+ "bg": {"title": "Екип - адв. Силвия Марушкина | SM Legal",
   "desc": "Адвокат Силвия Марушкина — търговско и корпоративно право, венчър капитал, интелектуална собственост, имиграционно и трудово право. Основател на SM Legal, София.",
   "h1": "Екип", "sub": "Зад всяко решение стои личен ангажимент към успеха на клиента.",
   "bio": ["Адв. Силвия Марушкина има практика в областта на търговското и корпоративното право, сделките с рисков капитал и интелектуалната собственост и дългогодишен опит в работата с български и международни клиенти.",
           "Практиката ѝ обхваща учредяването и корпоративното обслужване на дружества, структурирането на инвестиционни сделки, регистрацията и защитата на търговски марки в България, в Европейския съюз и по Мадридската система, както и имиграционните и трудовоправните въпроси на компании, които привличат специалисти от чужбина.",
           "Към всеки възложен казус подхожда с прецизност, отговорност и лична ангажираност към интересите на клиента."],
   "focus": "Основни области", "langs_h": "Езици"},
- "en": {"title": "Team — Sylvia Marushkina, Attorney-at-law | SM Legal",
+ "en": {"title": "Team - Sylvia Marushkina, Attorney-at-law | SM Legal",
   "desc": "Sylvia Marushkina, attorney-at-law — corporate and commercial law, venture capital, intellectual property, immigration and employment law. Founder of SM Legal, Sofia.",
   "h1": "Team", "sub": "Behind every solution stands a personal commitment to the client's success.",
   "bio": ["Sylvia Marushkina specialises in commercial and corporate law, venture capital transactions and intellectual property, and has long-standing experience working with Bulgarian and international clients.",
@@ -654,10 +654,10 @@ def team_block(lang, path):
 
 # ---- insights
 INS = {
- "bg": {"title": "Публикации — статии и новини | SM Legal",
+ "bg": {"title": "Публикации - статии и новини | SM Legal",
         "desc": "Правни анализи и новини от SM Legal: законодателни промени и практически насоки в областта на търговското право, рисковия капитал, имиграцията, корпоративното съответствие и интелектуалната собственост.",
         "h1": "Публикации", "sub": "Анализи, практически насоки и новини за законодателни промени, които засягат вашия бизнес."},
- "en": {"title": "Insights — Articles and News | SM Legal",
+ "en": {"title": "Insights - Articles and News | SM Legal",
         "desc": "Legal articles and news from SM Legal: legislative updates and practical guidance on Bulgarian corporate law, venture capital, immigration, compliance and intellectual property.",
         "h1": "Insights", "sub": "Articles, analysis and news on legislative changes that affect your business."},
 }
@@ -716,7 +716,7 @@ def build_post(x, lang):
 
 # ---- contact
 CONTACT = {
- "bg": {"title": "Контакти — заявете консултация | SM Legal, София",
+ "bg": {"title": "Контакти - заявете консултация | SM Legal, София",
   "desc": "Свържете се с адвокатска кантора SM Legal в София, ул. „Добротица Деспот“ 41. Заявете консултация по търговско и корпоративно, трудово, имиграционно право и други области на бизнес правото.",
   "h1": "Контакти", "sub": "Опишете накратко въпроса си и ще се свържем с вас в рамките на един работен ден. Всяка предоставена ни информация се ползва със закрилата на адвокатската тайна.",
   "form_h": "Заявка за консултация",
@@ -727,7 +727,7 @@ CONTACT = {
   "mail_note": "Бутонът отваря вашата пощенска програма. Данните, които ни изпращате, се обработват съгласно",
   "copy": "Копирай адреса", "copied": "Адресът е копиран",
   "map": "Вижте на картата"},
- "en": {"title": "Contact — Request a Consultation | SM Legal, Sofia",
+ "en": {"title": "Contact - Request a Consultation | SM Legal, Sofia",
   "desc": "Contact SM Legal law firm in Sofia, Bulgaria — 41 Dobrotitsa Despot Str. Request a consultation on corporate, employment, immigration law and more.",
   "h1": "Contact", "sub": "Briefly describe your question and we will get back to you within one business day.",
   "form_h": "Consultation request",

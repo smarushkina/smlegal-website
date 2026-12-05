@@ -32,7 +32,7 @@ for fn, (c1, c2, bar, bg) in variants.items():
     rect = f'<rect width="{W}" height="{H}" rx="18" fill="{bg}"/>' if bg else ''
     sub_op = ' fill-opacity=".75"' if fn == 'logo-rose' else ''
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="SM Legal — Marushkina Law Firm">'
-           f'<title>SM Legal — Marushkina Law Firm</title>{rect}<rect x="30" y="12" width="4.5" height="196" fill="{bar}"/>'
+           f'<title>SM Legal - Marushkina Law Firm</title>{rect}<rect x="30" y="12" width="4.5" height="196" fill="{bar}"/>'
            f'<path fill="{c1}" d="{name}"/><path fill="{c2}"{sub_op} d="{sub}"/></svg>')
     open(f'{OUT}/{fn}.svg', 'w').write(svg)
 # monogram favicon
