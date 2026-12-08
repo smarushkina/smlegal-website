@@ -15,7 +15,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-04</lastmod>
+ <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-08</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -160,6 +160,11 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/trade-representative-office-bulgaria.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
  </url>
+ <url><loc>https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html</loc><lastmod>2026-12-08</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
+ </url>
  <url><loc>https://smlegal.bg/en/</loc><lastmod>2026-12-05</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/"/>
@@ -175,7 +180,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-04</lastmod>
+ <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-08</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -319,5 +324,10 @@
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/trade-representative-office-bulgaria.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/targovsko-predstavitelstvo-v-balgariya.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html</loc><lastmod>2026-12-08</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
  </url>
 </urlset>
