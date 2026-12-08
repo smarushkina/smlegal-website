@@ -1110,5 +1110,105 @@ INSIGHTS = [
    'faq': [('Can a trade representative office carry out commercial activity?', "No. The office is not a legal entity and may not carry out commercial activity in its own name. It represents the foreign company's interests, researches the market and builds contacts."), ('How many representatives can obtain residence?', 'Up to two representatives of one foreign company can obtain a long-term residence permit on this basis.'), ('What turnover must the foreign company have?', 'At least EUR 51,129 per year in each of the two consecutive years preceding the registration of the office.'), ('Does the representative have to live in Bulgaria?', 'Yes, this matters on renewal. Following the December 2026 amendments, the representative should have resided in Bulgaria for at least half of the previous authorised period for the residence to be extended. There is no such requirement for the first application.')],
    'faq_title': 'Questions and answers',
   },
+ },
+{
+  'id': 'blue-card-family', "related": ["blue-card", "single-permit-2026"], "published_meta": True, "og_headline": True,
+  'type': 'article',
+  'date': '2026-12-08',
+  'practice': 'immigration',
+  'read': 3,
+  'dark_headings': True,
+  'bg': {
+   'slug': 'sabirane-na-semeystvoto-sinya-karta-i-erpr', "card_excerpt": "Какви са изискванията за събиране на семейството при Синя карта на ЕС и при единно разрешение за пребиваване и работа (ЕРПР) — етапи, документи и срокове.", "aside_short": "Синя карта на ЕС, единно разрешение, пребиваване на основание търговска дейност и събиране на семейството.", "keywords": "събиране на семейството, Синя карта на ЕС, ЕРПР, единно разрешение за пребиваване и работа, членове на семейството, продължително пребиваване, виза D", "og_image_alt": "Събиране на семейството при Синя карта на ЕС и ЕРПР",
+   'title': 'Събиране на семейството при Синя карта на ЕС и ЕРПР',
+   'excerpt': 'Кога и как съпругът и децата на притежател на Синя карта на ЕС или на ЕРПР могат да получат право на пребиваване в България.',
+   'seo_title': 'Събиране на семейството при Синя карта и ЕРПР',
+   'seo_desc': 'Събиране на семейството при Синя карта на ЕС и ЕРПР: кога може да се подаде, етапи, документи, срокове и право на работа на семейството.',
+   'schema_desc': 'Събиране на семейството при Синя карта на ЕС и ЕРПР: кога може да се подаде, етапи, документи, срокове и право на работа на семейството.',
+   'about': 'Имиграционно право',
+   'og_image': 'og/family-reunification-bg.png',
+   'body': """
+<p>За много служители от трети държави решението да приемат работа в България зависи от това дали семейството им ще може да ги последва. Законът позволява събиране на семейството както на притежателите на <a href="sinya-karta-na-es-v-balgariya-rakovodstvo-za-rabotodateli.html">Синя карта на ЕС</a>, така и на притежателите на <a href="promeni-erpr-zakon-za-chuzhdentsite-2026.html">единно разрешение за пребиваване и работа (ЕРПР)</a>. Процедурата е еднаква, но двата режима се различават в момента, от който тя може да започне.</p>
+<h2>Кои са членовете на семейството?</h2>
+<p>Членове на семейството са съпругът или съпругата и ненавършилите 18 години деца, които не са сключили брак, при условие че живеят в едно домакинство с притежателя на разрешението. Партньорите без брак не попадат в това определение.</p>
+<h2>Кога може да се подаде заявлението?</h2>
+<p>Притежателят на Синя карта на ЕС може да поиска събиране на семейството веднага след издаването на картата. За него не се изисква минимален срок на пребиваване в България.</p>
+<p>Притежателят на ЕРПР може да подаде заявлението, след като е пребивавал законно в България най-малко една година.</p>
+<h2>Първи етап: разрешение за събиране на семейството</h2>
+<p>Притежателят на Синята карта или на ЕРПР подава заявление в дирекция „Миграция“ на МВР или в звеното „Миграция“ на съответната областна дирекция на МВР. Към заявлението се прилагат:</p>
+<ul>
+<li>паспорт на члена на семейството, валиден най-малко 6 месеца;</li>
+<li>удостоверение за брак или за раждане;</li>
+<li>свидетелство за съдимост на члена на семейството;</li>
+<li>доказателство за осигурено жилище;</li>
+<li>доказателства за средства за издръжка на семейството — не по-малко от минималната работна заплата.</li>
+</ul>
+<p>Решението се взема в срок до един месец след съгласуване с ДАНС. Положителното решение позволява на члена на семейството да получи виза тип D по облекчена процедура. Визата се иска в българското консулство в държавата му на пребиваване в срок до 6 месеца от уведомяването.</p>
+<h2>Втори етап: разрешение за пребиваване в България</h2>
+<p>След като пристигне с виза тип D, членът на семейството подава заявление за продължително пребиваване в дирекция „Миграция“. Той отново доказва жилище, здравна застраховка и средства за издръжка.</p>
+<p>При Синя карта на ЕС заявлението се подава не по-късно от 14 дни преди изтичането на визата, а решението се взема в 14-дневен срок. Разрешението на члена на семейството е със срока на Синята карта.</p>
+<p>При ЕРПР правото на пребиваване на семейството зависи от разрешението на притежателя. ЕРПР се издава за срок до три години, затова притежателят трябва да поиска подновяването му не по-късно от два месеца преди изтичането му.</p>
+<h2>Право на работа</h2>
+<p>И при двата режима членовете на семейството могат да работят след разрешение за работа от Агенцията по заетостта. Разрешението се иска от работодателя и важи, докато членът на семейството има право на пребиваване.</p>
+<h2>Практически съвети</h2>
+<ul>
+<li>Притежателят на ЕРПР да не подава заявлението преди да е изтекла една година законно пребиваване.</li>
+<li>Удостоверенията за брак и за раждане да са с апостил или легализация и с превод от оторизиран преводач.</li>
+<li>Доказателствата за жилище и за доходи да покриват цялото семейство.</li>
+<li>Визата да се поиска в 6-месечния срок след положителното решение.</li>
+<li>Преди подновяване да се провери <a href="promeni-erpr-zakon-za-chuzhdentsite-2026.html">измененият от декември 2026 г. режим</a>, който изисква пребиваване в страната поне половината от предходния разрешен срок.</li>
+</ul>
+<h2>Как можем да съдействаме?</h2>
+<p>Адвокатско дружество Марушкина съдейства на притежатели на <a href="../pravni-uslugi/sinya-karta-na-es.html">Синя карта на ЕС</a> и на ЕРПР и на техните работодатели при събирането на семейството — от подготовката на документите до получаването на разрешенията за пребиваване. <a href="../kontakti.html">Свържете се с нас</a> на <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('Кога притежател на ЕРПР може да поиска събиране на семейството?', 'След като е пребивавал законно в България най-малко една година.'), ('А притежателят на Синя карта на ЕС?', 'Веднага след издаването на картата, без изискване за минимален срок на пребиваване.'), ('Колко време отнема процедурата?', 'Решението по събирането на семейството се взема в срок до един месец след съгласуване с ДАНС. Към него се добавят времето за издаване на виза тип D и производството по разрешението за пребиваване в България.'), ('Може ли съпругът ми да работи в България?', 'Да, и при двата режима — след разрешение за работа от Агенцията по заетостта, което се иска от работодателя.')],
+   'faq_title': 'Въпроси и отговори',
+  },
+  'en': {
+   'slug': 'family-reunification-bulgaria-blue-card-single-permit', "listing_read": "Read more", "card_excerpt": "Family reunification requirements for holders of an EU Blue Card and of a single residence and work permit in Bulgaria — stages, documents and deadlines.", "aside_short": "EU Blue Card, single permit, residence based on business activity and family reunification.", "author_role": "Attorney-at-law, founder of SM Legal", "keywords": "family reunification Bulgaria, EU Blue Card family, single permit family Bulgaria, residence permit family members, type D visa", "og_image_alt": "Family reunification in Bulgaria: EU Blue Card and single permit",
+   'title': 'Family Reunification in Bulgaria: EU Blue Card and Single Permit',
+   'excerpt': 'When and how the spouse and children of an EU Blue Card holder or of a single permit holder can obtain the right to reside in Bulgaria.',
+   'seo_title': 'Family Reunification: EU Blue Card and Single Permit',
+   'seo_desc': 'Family reunification for EU Blue Card and single permit holders in Bulgaria: when to apply, stages, documents, deadlines and the right to work.',
+   'schema_desc': 'Family reunification for EU Blue Card and single permit holders in Bulgaria: when to apply, stages, documents, deadlines and the right to work.',
+   'about': 'Immigration law',
+   'og_image': 'og/family-reunification-en.png',
+   'body': """
+<p>For many employees from third countries, the decision to accept a job in Bulgaria depends on whether their family can follow them. Bulgarian law allows family reunification for holders of an <a href="eu-blue-card-bulgaria-employer-guide.html">EU Blue Card</a> and for holders of a <a href="single-permit-bulgaria-2026-amendments.html">single residence and work permit (single permit)</a>. The procedure is the same, but the two regimes differ in when it can begin.</p>
+<h2>Who counts as a family member?</h2>
+<p>Family members are the spouse and unmarried children under 18, provided they live in the same household as the permit holder. Unmarried partners are not covered.</p>
+<h2>When can the application be filed?</h2>
+<p>An EU Blue Card holder may apply for family reunification as soon as the card is issued. No minimum period of residence in Bulgaria is required.</p>
+<p>A single permit holder may apply after at least one year of lawful residence in Bulgaria.</p>
+<h2>Stage one: authorisation for family reunification</h2>
+<p>The holder of the Blue Card or single permit files an application with the Migration Directorate of the Ministry of Interior or with the migration unit of the relevant regional police directorate. The application must include:</p>
+<ul>
+<li>the family member's passport, valid for at least 6 months;</li>
+<li>a marriage or birth certificate;</li>
+<li>the family member's criminal record certificate;</li>
+<li>proof of accommodation;</li>
+<li>proof of means to support the family — no less than the national minimum wage.</li>
+</ul>
+<p>A decision is taken within one month after coordination with the State Agency for National Security. A positive decision allows the family member to obtain a type D visa under a simplified procedure. The visa must be requested at the Bulgarian consulate in their country of residence within 6 months of notification.</p>
+<h2>Stage two: residence permit in Bulgaria</h2>
+<p>Once in Bulgaria on the type D visa, the family member applies to the Migration Directorate for long-term residence, again showing accommodation, health insurance and means of subsistence.</p>
+<p>Under the EU Blue Card, the application must be filed no later than 14 days before the visa expires, and a decision is taken within 14 days. The family member's permit runs for the same period as the Blue Card.</p>
+<p>Under the single permit, the family's right of residence depends on the holder's permit. As a single permit is issued for up to three years, the holder must apply for renewal no later than two months before it expires.</p>
+<h2>Right to work</h2>
+<p>Under both regimes, family members may work after obtaining a work permit from the Employment Agency. The permit is requested by the employer and remains valid for as long as the family member has a right of residence.</p>
+<h2>Practical tips</h2>
+<ul>
+<li>Single permit holders should not apply before completing one year of lawful residence.</li>
+<li>Marriage and birth certificates need an apostille or legalisation and a translation by an authorised translator.</li>
+<li>Proof of accommodation and income must cover the whole family.</li>
+<li>The visa must be requested within 6 months of the positive decision.</li>
+<li>Before renewal, check the <a href="single-permit-bulgaria-2026-amendments.html">regime amended in December 2026</a>, which requires presence in Bulgaria for at least half of the previous authorised period.</li>
+</ul>
+<h2>How can we help?</h2>
+<p>SM Legal — Marushkina Law Firm assists holders of an <a href="../practice-areas/eu-blue-card-bulgaria.html">EU Blue Card</a> or a single permit, and their employers, with family reunification — from preparing the documents to obtaining the residence permits. <a href="../contact.html">Contact us</a> at <a href="mailto:smarushkina@smlegal.bg">smarushkina@smlegal.bg</a>.</p>
+""",
+   'faq': [('When can a single permit holder apply for family reunification?', 'After at least one year of lawful residence in Bulgaria.'), ('And an EU Blue Card holder?', 'As soon as the card is issued, with no minimum period of residence.'), ('How long does the procedure take?', 'The decision on family reunification is taken within one month after coordination with the State Agency for National Security. The time needed for the type D visa and for the residence permit in Bulgaria comes on top of this.'), ('Can my spouse work in Bulgaria?', 'Yes, under both regimes — after a work permit from the Employment Agency, requested by the employer.')],
+   'faq_title': 'Questions and answers',
+  },
  }
 ]
