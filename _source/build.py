@@ -3,6 +3,7 @@
 import os, json, shutil, html, datetime, posixpath
 from content_practice1 import PRACTICES_1
 from content_practice2 import PRACTICES_2
+from content_home import HOME_LIVE
 from content_insights import INSIGHTS
 from content_seo import TITLES, DESCRIPTIONS
 from content_services import SERVICES
@@ -439,27 +440,25 @@ HOME = {
 }
 HOME["bg"]["values"][2] = ("Бизнес мислене", HOME["bg"]["values"][2][1])
 
+def latest_items(lang, path, n=5):
+    """Петте най-нови публикации за лентата „Последни новини и статии“ на началната страница."""
+    t = T[lang]; items = []
+    for x in sorted(INSIGHTS, key=lambda x: x["date"], reverse=True)[:n]:
+        y, m, d = map(int, x["date"].split("-"))
+        news = x["type"] == "news"
+        items.append(f'   <a class="lp{' lp--news' if news else ''} reveal" href="{rel(path, post_path(x, lang))}"><span class="lp__meta"><b>{t['news'] if news else t['article']}</b> {d} {t['months'][m-1]} {y}</span><h3>{esc(x[lang]['title'])}</h3><span class="link-arrow">{t['read']}</span></a>')
+    return "\n".join(items)
+
 def build_home(lang):
     t = T[lang]; h = HOME[lang]
     path = ROUTES["home"][lang]; alt = ROUTES["home"]["en" if lang == "bg" else "bg"]
     out = head(lang, path, h["title"], h["desc"], alt, schema=[{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "SM Legal", "inLanguage": ["bg", "en"], "publisher": {"@id": ORG_ID}}])
     out += header(lang, path, "home", alt)
-    out += f"""<section class="hero"><div class="wrap hero__grid hero__grid--solo">
- <div class="hero__copy reveal"><span class="eyebrow">{h['eyebrow']}</span><h1>{h['h1']}</h1><p class="lead">{h['lead']}</p>
- <div class="hero__cta"><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a><a class="btn btn--ghost" href="{rel(path, ROUTES['practice'][lang])}">{t['all_practices']}</a></div></div>
-</div></section>
-<section class="section"><div class="wrap grid-2">
- <div class="reveal"><span class="eyebrow">{h['about_eb']}</span><h2>{h['about_h']}</h2>
- <a class="link-arrow" href="{rel(path, ROUTES['about'][lang])}">{t['more']}</a></div>
- <div class="values reveal">{''.join(f'<div class="value"><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for a,b in h['values'])}</div>
-</div></section>
-<section class="section section--slate"><div class="wrap">
- <div class="sec-head"><span class="eyebrow">{h['steps_eb']}</span><h2>{h['steps_h']}</h2></div>
- <ol class="steps">{''.join(f'<li class="step reveal"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a,b in h['steps'])}</ol>
-</div></section>
-"""
+    hl = HOME_LIVE[lang]
+    out = out.replace('<main id="main">', hl["strip"] + '<main id="main">', 1)
+    out += hl["main"].replace("{LATEST_ITEMS}", latest_items(lang, path))
     out += cta_band(lang, path) + footer(lang, path)
-    emit(path, out, lang, alt)
+    emit(path, out, lang, alt, lastmod=max("2026-12-05", max(x["date"] for x in INSIGHTS)))
 
 def explorer(lang, path, more):
     tabs = []; panels = []
