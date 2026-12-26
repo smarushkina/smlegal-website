@@ -266,6 +266,7 @@ def footer(lang, path):
    <div>
     {logo(rel(path, ROUTES['home'][lang]), variant='logo-rose').replace('{LOGO_PREFIX}', rel(path, 'x')[:-1])}
     <p>{t['foot_about']}</p>
+    <p class="foot-syn"><a href="https://scaleyourmark.com/{'' if lang == 'bg' else 'en/'}">ScaleYourMark — {'регистрация на търговска марка онлайн' if lang == 'bg' else 'online trade mark registration'}</a></p>
    </div>
    <div class="foot-contact-col"><h4>{t['foot_visit']}</h4>
     <p class="foot-addr">{icon('pin')}<span>{t['address']}</span></p>
