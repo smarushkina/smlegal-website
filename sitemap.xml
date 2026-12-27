@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
- <url><loc>https://smlegal.bg/</loc><lastmod>2026-12-08</lastmod>
+ <url><loc>https://smlegal.bg/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/"/>
@@ -15,7 +15,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-08</lastmod>
+ <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -100,6 +100,16 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas/trade-mark-registration-bulgaria.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi/registratsiya-na-targovska-marka.html"/>
  </url>
+ <url><loc>https://smlegal.bg/publikatsii/kolko-struva-registratsiya-na-targovska-marka.html</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/kolko-struva-registratsiya-na-targovska-marka.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/how-much-does-trademark-registration-cost.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/kolko-struva-registratsiya-na-targovska-marka.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/publikatsii/registratsiya-na-logo-kato-targovska-marka.html</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/registratsiya-na-logo-kato-targovska-marka.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/registering-a-logo-as-a-trademark.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/registratsiya-na-logo-kato-targovska-marka.html"/>
+ </url>
  <url><loc>https://smlegal.bg/publikatsii/prodalzhen-srok-preobrazuvane-kapital-evro.html</loc><lastmod>2026-09-08</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/prodalzhen-srok-preobrazuvane-kapital-evro.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/extended-deadline-share-capital-euro-conversion.html"/>
@@ -165,7 +175,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/</loc><lastmod>2026-12-08</lastmod>
+ <url><loc>https://smlegal.bg/en/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/"/>
@@ -180,7 +190,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-08</lastmod>
+ <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -264,6 +274,16 @@
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/pravni-uslugi/registratsiya-na-targovska-marka.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas/trade-mark-registration-bulgaria.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi/registratsiya-na-targovska-marka.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/insights/how-much-does-trademark-registration-cost.html</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/kolko-struva-registratsiya-na-targovska-marka.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/how-much-does-trademark-registration-cost.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/kolko-struva-registratsiya-na-targovska-marka.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/insights/registering-a-logo-as-a-trademark.html</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/registratsiya-na-logo-kato-targovska-marka.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/registering-a-logo-as-a-trademark.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/registratsiya-na-logo-kato-targovska-marka.html"/>
  </url>
  <url><loc>https://smlegal.bg/en/insights/extended-deadline-share-capital-euro-conversion.html</loc><lastmod>2026-09-08</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/prodalzhen-srok-preobrazuvane-kapital-evro.html"/>

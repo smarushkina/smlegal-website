@@ -3,6 +3,78 @@
 
 INSIGHTS = [
 {
+ "id": "tm-cost", "related": ["tm-logo", "trademarks"], "type": "article", "date": "2026-12-27", "practice": "ip", "read": 3, "dark_headings": True,
+ "bg": {
+  "slug": "kolko-struva-registratsiya-na-targovska-marka",
+  "title": "Колко струва регистрацията на търговска марка: кратък отговор",
+  "excerpt": "Държавните такси за регистрация на търговска марка в България, в Европейския съюз и по Мадридската система — накратко, с връзка към подробно ръководство с примерни изчисления.",
+  "body": """
+<p>Разходите за регистрация на търговска марка се състоят от държавни такси, дължими на компетентното ведомство, и възнаграждение за подготовката и подаването на заявката. Определящи за размера им са територията на закрила и броят на класовете стоки и услуги по Ницската класификация.</p>
+<h2>Държавни такси накратко</h2>
+<ul>
+<li><strong>България (Патентно ведомство):</strong> 265,87 € за заявяване и експертиза до три класа, 15,34 € за всеки следващ клас и 25,56 € за издаване на свидетелство за регистрация. За марка в един клас държавните такси са общо 291,43 €.</li>
+<li><strong>Европейски съюз (EUIPO):</strong> 850 € за един клас при електронно подаване, 50 € за втори клас и по 150 € за всеки следващ клас.</li>
+<li><strong>Международна регистрация (СОИС):</strong> основна такса 653 швейцарски франка за черно-бяла и 903 швейцарски франка за цветна марка, към която се добавят такси за всяка посочена държава.</li>
+</ul>
+<p>Държавните такси не се облагат с ДДС. За поддържане на регистрацията не се дължат годишни такси: регистрацията е със срок 10 години от датата на подаване на заявката и може да се подновява неограничено (чл. 22 ЗМГО).</p>
+<h2>Подробно ръководство</h2>
+<p>Примерни изчисления с възнаграждение и ДДС, факторите, които определят крайната сума, и възможността за частично възстановяване на таксите по Фонда за МСП на EUIPO са разгледани в статията <a href="https://scaleyourmark.com/novini/kolko-struva-registratsiya-na-marka/">„Колко струва регистрацията на търговска марка в България и Европейския съюз?“</a> в ScaleYourMark — онлайн платформата за регистрация на търговски марки, при която адвокат преглежда и подава всяка заявка.</p>
+"""
+ },
+ "en": {
+  "slug": "how-much-does-trademark-registration-cost",
+  "title": "How Much Does Trademark Registration Cost? The Short Answer",
+  "excerpt": "Official fees for registering a trademark in Bulgaria, the European Union and under the Madrid System — in brief, with a link to a detailed guide with worked examples.",
+  "body": """
+<p>The cost of registering a trademark consists of official fees payable to the competent office and the fee for preparing and filing the application. The amount depends mainly on the territory of protection and the number of classes of goods and services under the Nice Classification.</p>
+<h2>Official fees in brief</h2>
+<ul>
+<li><strong>Bulgaria (Bulgarian Patent Office):</strong> €265.87 for filing and examination for up to three classes, €15.34 for each additional class and €25.56 for the registration certificate. For a mark in one class, official fees total €291.43.</li>
+<li><strong>European Union (EUIPO):</strong> €850 for one class when filed electronically, €50 for the second class and €150 for each further class.</li>
+<li><strong>International registration (WIPO):</strong> a basic fee of CHF 653 for a black-and-white and CHF 903 for a colour mark, plus fees for each designated country.</li>
+</ul>
+<p>Official fees are not subject to VAT. There are no annual maintenance fees: a registration lasts 10 years from the filing date and may be renewed indefinitely (Article 22 of the Bulgarian Marks and Geographical Indications Act).</p>
+<h2>Detailed guide</h2>
+<p>Worked examples including the service fee and VAT, the factors that determine the final amount and partial reimbursement of fees under the EUIPO SME Fund are covered in <a href="https://scaleyourmark.com/en/news/kolko-struva-registratsiya-na-marka/">“How Much Does It Cost to Register a Trademark in Bulgaria and the European Union?”</a> on ScaleYourMark — the online trademark registration platform where an attorney reviews and files every application.</p>
+"""
+ }
+},
+{
+ "id": "tm-logo", "related": ["tm-cost", "trademarks"], "type": "article", "date": "2026-12-27", "practice": "ip", "read": 3, "dark_headings": True,
+ "bg": {
+  "slug": "registratsiya-na-logo-kato-targovska-marka",
+  "title": "Регистрация на лого като търговска марка: три решения преди подаването",
+  "excerpt": "Вид на марката, цвят или черно-бяло и авторските права върху дизайна — трите въпроса, които следва да бъдат решени преди заявяването на лого като търговска марка.",
+  "body": """
+<p>Логото получава закрила като търговска марка с регистрацията: съгласно чл. 10, ал. 1 от Закона за марките и географските означения (ЗМГО) правото върху марка се придобива чрез регистрация, считано от датата на подаване на заявката. Преди подаването следва да бъдат решени три въпроса.</p>
+<h2>1. Вид на марката</h2>
+<p>Логото се заявява като фигуративна или комбинирана марка. Когато съдържа наименованието на предприятието, препоръчително е наименованието да бъде заявено и като самостоятелна словна марка, която го защитава независимо от шрифта и графичното оформление.</p>
+<h2>2. Цвят или черно-бяло</h2>
+<p>Представянето на марката в заявката определя какво се регистрира, а след регистрацията в марката не могат да се внасят промени (чл. 67, ал. 1 ЗМГО). Затова логото следва да бъде заявено във вида, в който действително ще се използва, като се съобрази значението на цветовете за неговата разпознаваемост.</p>
+<h2>3. Авторско право върху дизайна</h2>
+<p>Авторското право върху лого, създадено по поръчка, принадлежи на автора, освен ако в договора за възлагане е предвидено друго (чл. 42, ал. 1 от Закона за авторското право и сродните му права). Прехвърлянето на имуществените права или изричното право логото да бъде регистрирано като марка следва да бъде уредено писмено още при възлагането на дизайна.</p>
+<h2>Подробно ръководство</h2>
+<p>Видовете марки, обхватът на закрила на цветните и черно-белите марки, предварителното проучване и стъпките на регистрацията са разгледани в статията <a href="https://scaleyourmark.com/novini/kak-da-registriram-logo/">„Как да регистрирам лого като търговска марка?“</a> в ScaleYourMark — онлайн платформата за регистрация на търговски марки, при която адвокат преглежда и подава всяка заявка.</p>
+"""
+ },
+ "en": {
+  "slug": "registering-a-logo-as-a-trademark",
+  "title": "Registering a Logo as a Trademark: Three Decisions Before Filing",
+  "excerpt": "Type of mark, colour or black and white, and copyright in the design — the three questions to settle before filing a logo as a trademark.",
+  "body": """
+<p>A logo is protected as a trademark through registration: under Article 10(1) of the Bulgarian Marks and Geographical Indications Act, the right in a mark is acquired by registration, as from the filing date. Three questions should be settled before filing.</p>
+<h2>1. Type of mark</h2>
+<p>A logo is filed as a figurative or a combined mark. Where it contains the business name, it is advisable to file the name as a separate word mark as well, which protects it regardless of font and graphic layout.</p>
+<h2>2. Colour or black and white</h2>
+<p>The representation of the mark in the application determines what is registered, and once registered the mark cannot be changed (Article 67(1) of the Act). The logo should therefore be filed in the form in which it will actually be used, taking into account how much its colours matter for recognition.</p>
+<h2>3. Copyright in the design</h2>
+<p>Copyright in a commissioned logo belongs to its author unless the commissioning contract provides otherwise (Article 42(1) of the Bulgarian Copyright and Related Rights Act). The transfer of the economic rights, or an express right to register the logo as a trademark, should be agreed in writing when the design is commissioned.</p>
+<h2>Detailed guide</h2>
+<p>Types of marks, the scope of protection of colour and black-and-white marks, the prior search and the registration steps are covered in <a href="https://scaleyourmark.com/en/news/kak-da-registriram-logo/">“How to Register a Logo as a Trademark?”</a> on ScaleYourMark — the online trademark registration platform where an attorney reviews and files every application.</p>
+"""
+ }
+},
+{
  "id": "euro-capital", "related": ["eor", "hiring-models", "blue-card"], "type": "news", "date": "2026-09-08", "practice": "corporate", "read": 4,
  "bg": {
   "slug": "prodalzhen-srok-preobrazuvane-kapital-evro",
