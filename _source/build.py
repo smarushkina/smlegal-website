@@ -74,7 +74,7 @@ T = {
   "disclaimer": "Настоящата публикация има информационен характер и не представлява правна консултация. За становище по конкретен случай, моля, свържете се с нас.",
   "home_l": "Начало", "skip": "Към съдържанието", "menu": "Меню", "back_top": "Към началото",
   "cta_band_h": "Имате нужда от правна консултация?",
-  "cta_band_p": "Опишете накратко въпроса си — ще се свържем с вас в рамките на един работен ден.",
+  "cta_band_p": "Опишете накратко въпроса си и ще се свържем с вас в рамките на един работен ден.",
   "filter_all": "Всички", "filter_news": "Новини", "filter_articles": "Статии",
   "author": "Силвия Марушкина", "author_role": "Адвокат, основател на SM Legal",
   "ck_h": "Бисквитки", "ck_p": "Използваме само необходимите за работата на сайта технически средства. С ваше съгласие бихме използвали и аналитични бисквитки, за да подобряваме сайта.",
@@ -98,7 +98,7 @@ T = {
   "disclaimer": "This publication is for information purposes only and does not constitute legal advice. For advice on a specific matter, please contact us.",
   "home_l": "Home", "skip": "Skip to content", "menu": "Menu", "back_top": "Back to top",
   "cta_band_h": "Need legal advice?",
-  "cta_band_p": "Get in touch — we will respond within one business day.",
+  "cta_band_p": "Get in touch and we will respond within one business day.",
   "filter_all": "All", "filter_news": "News", "filter_articles": "Articles",
   "author": "Sylvia Marushkina", "author_role": "Attorney-at-law, Founder of SM Legal",
   "ck_h": "Cookies", "ck_p": "We only use the technical means needed for this website to work. With your consent, we would also use analytics cookies to improve the site.",
@@ -580,7 +580,7 @@ def practice_hub(lang, path):
             y = rel_posts[0]
             relh = f'<a class="hub__related" href="{rel(path, post_path(y, lang))}"><span>{x["related"]}</span>{esc(y[lang]["title"])}</a>'
         feats = [v for v in SERVICES if v["parent"] == key or key in v.get("also", [])]
-        svch = "".join(f'<a class="hub__svc" href="{rel(path, service_path(v, lang))}"><span>{t["featured"]}</span>{esc(v[lang]["title"])}{(' <em>— ' + esc(v[lang]["tagline"]) + '</em>') if v[lang].get("tagline") else ""}</a>' for v in feats)
+        svch = "".join(f'<a class="hub__svc" href="{rel(path, service_path(v, lang))}"><span>{t["featured"]}</span>{esc(v[lang]["title"])}{(' <em>' + esc(v[lang]["tagline"]) + '</em>') if v[lang].get("tagline") else ""}</a>' for v in feats)
         if svch: svch = f'<div class="hub__svcs">{svch}</div>'
         hidden = "" if sel else " hidden"
         panels.append(
@@ -791,7 +791,7 @@ def build_post(x, lang):
     out += f"""<section class="section"><div class="wrap article-wrap">
 <article class="prose{' prose--darkh' if x.get('dark_headings') else ''}">{d['body']}
 {faq_html}<p class="disclaimer">{t['disclaimer']}</p>
-<p style="font-size:.9rem;color:var(--muted)"><a href="{rel(path, ROUTES['about'][lang])}#{'ekip' if lang == 'bg' else 'team'}" rel="author"><strong style="color:var(--ink)">{t['author']}</strong></a> — {d.get('author_role', t['author_role'])}</p></article>
+<p style="font-size:.9rem;color:var(--muted)"><a href="{rel(path, ROUTES['about'][lang])}#{'ekip' if lang == 'bg' else 'team'}" rel="author"><strong style="color:var(--ink)">{t['author']}</strong></a>{d.get('author_sep', ' — ')}{d.get('author_role', t['author_role'])}</p></article>
 <aside class="aside">
  <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
  <div class="aside-box"><h3>{esc(pr[lang]['title'])}</h3><p style="font-size:.92rem;color:var(--muted)">{esc(d.get('aside_short', pr[lang]['short']))}</p><a class="link-arrow" href="{rel(path, practice_path(pr['key'], lang))}">{t['more']}</a></div>{svc_box}

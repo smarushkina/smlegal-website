@@ -1055,3 +1055,4 @@ html[lang="en"] .hub__faq.is-open::after{content:"Show less ↑"}
 .vr-promo__steps li{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);padding:14px 18px;font-family:var(--display);font-weight:300;font-size:1.05rem;color:var(--ink)}
 .vr-promo__steps span{flex:0 0 34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--slate);color:var(--rose);font-family:var(--sans);font-size:.85rem;font-weight:600}
 @media (max-width:860px){.vr-promo__in{grid-template-columns:1fr;gap:28px}.vr-promo{padding:42px 0}}
+.hub__svc em{display:block}

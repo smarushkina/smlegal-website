@@ -12,7 +12,7 @@ HOME_LIVE = {
  <div class="wrap news-strip__in">
   <span class="news-strip__tag">Актуално</span>
   <div class="news-strip__items" aria-live="off">
-   <a class="news-strip__item is-on" href="pravni-uslugi/venture-ready.html">Ново: Venture Ready — пакет за стартъпи при първа инвестиция</a>
+   <a class="news-strip__item is-on" href="pravni-uslugi/venture-ready.html">Ново: Venture Ready, пакет за стартъпи при първа инвестиция</a>
    <a class="news-strip__item" href="publikatsii/promeni-erpr-zakon-za-chuzhdentsite-2026.html">Промени в единното разрешение за пребиваване и работа от декември 2026 г. <span>(ДВ бр. 108/2026)</span></a>
    <a class="news-strip__item" href="publikatsii/targovsko-predstavitelstvo-v-balgariya.html">Търговско представителство в България: регистрация и право на пребиваване</a>
   </div>
@@ -43,7 +43,7 @@ HOME_LIVE = {
     <article class="bslide is-on" aria-roledescription="банер" aria-label="1 от 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 5 9 12 9 20l-4 8H19l-4-8c0-8 3-15 9-20z"/><circle cx="24" cy="19" r="4"/><path d="M19 32l-5 6 1 6 6-5M29 32l5 6-1 6-6-5M22 38h4"/></svg>
      <span class="bslide__tag">Ново · Venture Ready</span>
-     <h2 class="bslide__h">Venture Ready — правна подкрепа за стартъпи при първа инвестиция</h2>
+     <h2 class="bslide__h">Venture Ready: правна подкрепа за стартъпи при първа инвестиция</h2>
      <p>Учредяване, договор между съдружниците, преглед на инвестиционен договор и конвертируем заем, приемане на инвеститора за съдружник.</p>
      <a class="link-arrow" href="pravni-uslugi/venture-ready.html">Вижте пакета</a>
     </article>
@@ -73,7 +73,7 @@ HOME_LIVE = {
 </section>
 
 <section class="vr-promo"><div class="wrap vr-promo__in reveal">
- <div class="vr-promo__copy"><span class="eyebrow">Пакет за стартъпи</span><h2>Venture Ready</h2><p>Правна подкрепа за основатели при първа инвестиция — от учредяването на дружеството до вписването на инвеститора като съдружник. Фиксирано възнаграждение, договорено предварително.</p>
+ <div class="vr-promo__copy"><span class="eyebrow">Пакет за стартъпи</span><h2>Venture Ready</h2><p>Правна подкрепа за основатели при първа инвестиция: от учредяването на дружеството до вписването на инвеститора като съдружник. Фиксирано възнаграждение, договорено предварително.</p>
  <div class="hero__cta"><a class="btn" href="pravni-uslugi/venture-ready.html">Вижте пакета</a><a class="btn btn--ghost" href="kontakti.html">Заявете консултация</a></div></div>
  <ol class="vr-promo__steps"><li><span>1</span>Учредяване на дружеството</li><li><span>2</span>Договор между съдружниците</li><li><span>3</span>Инвестиционен договор или конвертируем заем</li><li><span>4</span>Приемане на инвеститора за съдружник</li></ol>
 </div></section>
@@ -102,7 +102,7 @@ HOME_LIVE = {
  <div class="wrap news-strip__in">
   <span class="news-strip__tag">Latest</span>
   <div class="news-strip__items" aria-live="off">
-   <a class="news-strip__item is-on" href="practice-areas/venture-ready.html">New: Venture Ready — a package for start-ups raising their first investment</a>
+   <a class="news-strip__item is-on" href="practice-areas/venture-ready.html">New: Venture Ready, a package for start-ups raising their first investment</a>
    <a class="news-strip__item" href="insights/single-permit-bulgaria-2026-amendments.html">Bulgaria’s Single Permit for residence and work: what changes from December 2026 <span>(State Gazette No. 108/2026)</span></a>
    <a class="news-strip__item" href="insights/trade-representative-office-bulgaria.html">Trade Representative Office in Bulgaria: registration and residence rights</a>
   </div>
@@ -132,7 +132,7 @@ HOME_LIVE = {
     <article class="bslide is-on" aria-roledescription="slide" aria-label="1 of 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 5 9 12 9 20l-4 8H19l-4-8c0-8 3-15 9-20z"/><circle cx="24" cy="19" r="4"/><path d="M19 32l-5 6 1 6 6-5M29 32l5 6-1 6-6-5M22 38h4"/></svg>
      <span class="bslide__tag">New · Venture Ready</span>
-     <h2 class="bslide__h">Venture Ready — legal support for start-ups raising their first investment</h2>
+     <h2 class="bslide__h">Venture Ready: legal support for start-ups raising their first investment</h2>
      <p>Incorporation, shareholders’ agreement, review of the investment or convertible loan agreement, and admission of the investor.</p>
      <a class="link-arrow" href="practice-areas/venture-ready.html">See the package</a>
     </article>
