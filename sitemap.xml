@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
- <url><loc>https://smlegal.bg/</loc><lastmod>2026-12-27</lastmod>
+ <url><loc>https://smlegal.bg/</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/"/>
@@ -15,7 +15,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-27</lastmod>
+ <url><loc>https://smlegal.bg/publikatsii.html</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -180,7 +180,12 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/</loc><lastmod>2026-12-27</lastmod>
+ <url><loc>https://smlegal.bg/publikatsii/venture-ready-paket-za-startapi-pri-parva-investitsiya.html</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/venture-ready-paket-za-startapi-pri-parva-investitsiya.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/venture-ready-package-for-start-ups-first-investment.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/venture-ready-paket-za-startapi-pri-parva-investitsiya.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/"/>
@@ -195,7 +200,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/practice-areas.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/pravni-uslugi.html"/>
  </url>
- <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-27</lastmod>
+ <url><loc>https://smlegal.bg/en/insights.html</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii.html"/>
@@ -359,5 +364,10 @@
   <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/family-reunification-bulgaria-blue-card-single-permit.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/sabirane-na-semeystvoto-sinya-karta-i-erpr.html"/>
+ </url>
+ <url><loc>https://smlegal.bg/en/insights/venture-ready-package-for-start-ups-first-investment.html</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="bg" href="https://smlegal.bg/publikatsii/venture-ready-paket-za-startapi-pri-parva-investitsiya.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://smlegal.bg/en/insights/venture-ready-package-for-start-ups-first-investment.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://smlegal.bg/publikatsii/venture-ready-paket-za-startapi-pri-parva-investitsiya.html"/>
  </url>
 </urlset>
