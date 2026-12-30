@@ -623,7 +623,7 @@ def build_practice(p, lang):
         byid = {y["id"]: y for y in INSIGHTS}
         related = [byid[i] for i in p["related_posts"]]
     others = "".join(f'<li><a href="{rel(path, practice_path(o["key"], lang))}"{" aria-current=page" if o is p else ""}>{esc(o[lang]["title"])}</a></li>' for o in PRACTICES)
-    feats = [v for v in SERVICES if v["parent"] == p["key"]]
+    feats = [v for v in SERVICES if v["parent"] == p["key"] or p["key"] in v.get("also", [])]
     feat_html = ""
     if feats:
         feat_html = f'<div class="aside-box"><h3>{t["featured"]}</h3><ul>' + "".join(f'<li><a href="{rel(path, service_path(v, lang))}">{esc(v[lang]["title"])}</a></li>' for v in feats) + '</ul></div>\n '
@@ -668,7 +668,7 @@ def build_service(v, lang):
     out += f"""<section class="section"><div class="wrap article-wrap">
 <div class="prose prose--darkh">{d['body']}
  <h2>{t['faq']}</h2>
- <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in d['faq'])}</div>
+ <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in d['faq'])}</div>{chr(10) + d['after_faq'] if d.get('after_faq') else ''}
 </div>
 <aside class="aside">
  <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
