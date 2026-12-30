@@ -297,6 +297,7 @@ SERVICES = [
  "bg": {
   "slug": "venture-ready",
   "title": "Venture Ready",
+  "tagline": "пакет за стартъпи при първа инвестиция",
   "lead": "Правна подкрепа за стартъпи при първа инвестиция — от учредяването на дружеството до вписването на инвеститора като съдружник в Търговския регистър.",
   "seo_title": "Venture Ready — адвокат за стартъпи и инвестиции | SM Legal",
   "desc": "Правна подкрепа за стартъпи при първа инвестиция: учредяване, договор между съдружниците, инвестиционен договор и конвертируем заем. Фиксирано възнаграждение.",
@@ -338,6 +339,7 @@ SERVICES = [
  "en": {
   "slug": "venture-ready",
   "title": "Venture Ready",
+  "tagline": "a package for start-ups raising their first investment",
   "lead": "Legal support for start-ups raising their first investment, from incorporating the company to registering the investor as a shareholder in the Commercial Register.",
   "seo_title": "Venture Ready — Start-up Investment Lawyer in Bulgaria | SM Legal",
   "desc": "Legal support for start-ups in Bulgaria raising a first round: incorporation, shareholders' agreement, investment and convertible loan agreements. Fixed fee.",

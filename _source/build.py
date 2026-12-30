@@ -579,13 +579,16 @@ def practice_hub(lang, path):
         if rel_posts:
             y = rel_posts[0]
             relh = f'<a class="hub__related" href="{rel(path, post_path(y, lang))}"><span>{x["related"]}</span>{esc(y[lang]["title"])}</a>'
+        feats = [v for v in SERVICES if v["parent"] == key or key in v.get("also", [])]
+        svch = "".join(f'<a class="hub__svc" href="{rel(path, service_path(v, lang))}"><span>{t["featured"]}</span>{esc(v[lang]["title"])}{(' <em>— ' + esc(v[lang]["tagline"]) + '</em>') if v[lang].get("tagline") else ""}</a>' for v in feats)
+        if svch: svch = f'<div class="hub__svcs">{svch}</div>'
         hidden = "" if sel else " hidden"
         panels.append(
             f'<article class="hub__panel" role="tabpanel" id="pnl-{key}" aria-labelledby="tab-{key}"{hidden}>'
             f'<header class="hub__head">{icon(p["icon"], "hub__icon")}<div><h2>{esc(d["title"])}</h2></div></header>'
             f'<p class="hub__lead">{esc(d["lead"])}</p>'
             f'<div class="hub__body hub__body--stack"><div><h3>{x["services"]}</h3><ul class="hub__list hub__list--2">{svc}</ul></div>'
-            f'<div class="hub__extra"><div class="hub__faq"><p class="hub__faq-l">{x["faq"]}</p><p class="hub__q">{esc(q)}</p><p>{esc(ans)}</p></div>{relh}</div></div>'
+            f'<div class="hub__extra"><div class="hub__faq"><p class="hub__faq-l">{x["faq"]}</p><p class="hub__q">{esc(q)}</p><p>{esc(ans)}</p></div>{relh}</div></div>{svch}'
             f'<footer class="hub__foot"><div class="hub__cta"><a class="btn" href="{rel(path, practice_path(key, lang))}">{x["more"]}</a>'
             f'<a class="btn btn--ghost" href="{rel(path, ROUTES["contact"][lang])}">{t["cta"]}</a></div>'
             f'<div class="hub__steps"><button type="button" data-step="-1" aria-label="{x["prev"]}">&larr;</button><button type="button" data-step="1" aria-label="{x["next"]}">&rarr;</button></div></footer>'

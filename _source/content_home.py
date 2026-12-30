@@ -48,10 +48,10 @@ HOME_LIVE = {
     </article>
     <article class="bslide" aria-roledescription="банер" aria-label="2 от 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 5 9 12 9 20l-4 8H19l-4-8c0-8 3-15 9-20z"/><circle cx="24" cy="19" r="4"/><path d="M19 32l-5 6 1 6 6-5M29 32l5 6-1 6-6-5M22 38h4"/></svg>
-     <span class="bslide__tag">Стартъпи</span>
-     <h2 class="bslide__h">Правна подкрепа за стартъпи и основатели</h2>
-     <p>Учредяване, споразумение между съдружниците и преглед на инвестиционни договори и конвертируеми заеми.</p>
-     <a class="link-arrow" href="pravni-uslugi/startapi-i-tehnologii.html">Научете повече</a>
+     <span class="bslide__tag">Ново · Venture Ready</span>
+     <h2 class="bslide__h">Venture Ready — правна подкрепа за стартъпи при първа инвестиция</h2>
+     <p>Учредяване, договор между съдружниците, преглед на инвестиционен договор и конвертируем заем, приемане на инвеститора за съдружник.</p>
+     <a class="link-arrow" href="pravni-uslugi/venture-ready.html">Вижте пакета</a>
     </article>
     <article class="bslide" aria-roledescription="банер" aria-label="3 от 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 5c-6 6-6 32 0 38M24 5c6 6 6 32 0 38M6 18h36M6 30h36"/><circle cx="36" cy="36" r="7" class="fill"/><path d="M33.5 36l2 2 3.5-4" /></svg>
@@ -130,10 +130,10 @@ HOME_LIVE = {
     </article>
     <article class="bslide" aria-roledescription="slide" aria-label="2 of 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 5 9 12 9 20l-4 8H19l-4-8c0-8 3-15 9-20z"/><circle cx="24" cy="19" r="4"/><path d="M19 32l-5 6 1 6 6-5M29 32l5 6-1 6-6-5M22 38h4"/></svg>
-     <span class="bslide__tag">Start-ups</span>
-     <h2 class="bslide__h">Legal support for start-ups and founders</h2>
-     <p>Incorporation, shareholders’ agreements and review of investment agreements and convertible loans.</p>
-     <a class="link-arrow" href="practice-areas/startups-technology.html">Learn more</a>
+     <span class="bslide__tag">New · Venture Ready</span>
+     <h2 class="bslide__h">Venture Ready — legal support for start-ups raising their first investment</h2>
+     <p>Incorporation, shareholders’ agreement, review of the investment or convertible loan agreement, and admission of the investor.</p>
+     <a class="link-arrow" href="practice-areas/venture-ready.html">See the package</a>
     </article>
     <article class="bslide" aria-roledescription="slide" aria-label="3 of 3">
      <svg class="bslide__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 5c-6 6-6 32 0 38M24 5c6 6 6 32 0 38M6 18h36M6 30h36"/><circle cx="36" cy="36" r="7" class="fill"/><path d="M33.5 36l2 2 3.5-4" /></svg>

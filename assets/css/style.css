@@ -1036,3 +1036,12 @@ html[lang="en"] .hub__faq.is-open::after{content:"Show less ↑"}
 @media (max-width:1080px){.hb{grid-template-columns:1fr;gap:32px}.latest__track{grid-auto-columns:calc((100% - 20px)/2)}}
 @media (max-width:640px){.news-strip__all{display:none}.latest__track{grid-auto-columns:85%}.bslide{padding:28px 24px 22px 28px}.bnr__nav{padding-left:28px}.hero__lines{opacity:.12}}
 @media (prefers-reduced-motion:reduce){.hero__lines,.news-strip__tag::before{animation:none}.bslide__icon *{stroke-dashoffset:0!important;animation:none!important}}
+
+/* Practice hub: link to a specific service page (30.12.2026) */
+.hub__svcs{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.hub__svc{flex:1 1 260px;display:flex;flex-direction:column;gap:4px;position:relative;padding:16px 48px 16px 22px;background:linear-gradient(135deg,#fbefe9,#f6dfd4);border:1px solid var(--rose);color:var(--ink);font-family:var(--display);font-weight:400;font-size:1.08rem;line-height:1.35;transition:background .3s,border-color .3s}
+.hub__svc span{font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-ink)}
+.hub__svc::after{content:"→";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--rose-ink);transition:transform .3s}
+.hub__svc:hover{border-color:var(--rose-d);background:#f6dfd4;color:var(--ink)}
+.hub__svc:hover::after{transform:translate(5px,-50%)}
+.hub__svc em{font-style:normal;font-weight:300;color:var(--text)}
