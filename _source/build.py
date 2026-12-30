@@ -751,6 +751,10 @@ def post_dates(x, lang):
 
 def build_post(x, lang):
     t = T[lang]; d = x[lang]
+    svc_box = ""
+    if x.get("service"):
+        v = [y for y in SERVICES if y["key"] == x["service"]][0]
+        svc_box = f'\n <div class="aside-box"><h3>{t["featured"]}</h3><ul><li><a href="{rel(post_path(x, lang), service_path(v, lang))}">{esc(v[lang]["title"])}</a></li></ul></div>'
     path = post_path(x, lang); alt = post_path(x, "en" if lang == "bg" else "bg")
     idx = ROUTES["insights"][lang]
     typ = t["news"] if x["type"] == "news" else t["article"]
@@ -787,7 +791,7 @@ def build_post(x, lang):
 <p style="font-size:.9rem;color:var(--muted)"><a href="{rel(path, ROUTES['about'][lang])}#{'ekip' if lang == 'bg' else 'team'}" rel="author"><strong style="color:var(--ink)">{t['author']}</strong></a> — {d.get('author_role', t['author_role'])}</p></article>
 <aside class="aside">
  <div class="aside-box aside-box--dark"><h3>{t['cta_band_h']}</h3><p>{t['cta_band_p']}</p><a class="btn" href="{rel(path, ROUTES['contact'][lang])}">{t['cta']}</a></div>
- <div class="aside-box"><h3>{esc(pr[lang]['title'])}</h3><p style="font-size:.92rem;color:var(--muted)">{esc(d.get('aside_short', pr[lang]['short']))}</p><a class="link-arrow" href="{rel(path, practice_path(pr['key'], lang))}">{t['more']}</a></div>
+ <div class="aside-box"><h3>{esc(pr[lang]['title'])}</h3><p style="font-size:.92rem;color:var(--muted)">{esc(d.get('aside_short', pr[lang]['short']))}</p><a class="link-arrow" href="{rel(path, practice_path(pr['key'], lang))}">{t['more']}</a></div>{svc_box}
 </aside></div></section>
 <section class="section section--white"><div class="wrap"><div class="sec-head"><span class="eyebrow">{t['related']}</span></div><div class="posts">{''.join(post_card(y, lang, path) for y in others)}</div></div></section>"""
     out += footer(lang, path)

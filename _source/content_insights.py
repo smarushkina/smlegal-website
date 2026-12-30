@@ -226,7 +226,7 @@ INSIGHTS = [
  }
 },
 {
- "id": "vc-instruments", "related": ["eor", "hiring-models", "blue-card"], "type": "article", "date": "2026-08-25", "practice": "vc", "read": 6,
+ "id": "vc-instruments", "service": "venture-ready", "related": ["eor", "hiring-models", "blue-card"], "type": "article", "date": "2026-08-25", "practice": "vc", "read": 6,
  "bg": {
   "slug": "konvertiruem-zaem-ili-dyalove-finansirane-na-startap",
   "title": "Конвертируем заем или дялове: как да структурираме първото финансиране на стартъп",
